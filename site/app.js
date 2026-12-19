@@ -3,14 +3,14 @@
 (function () {
   var prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // 1. Scroll-collapsing top navigation + "+" drawer/expand
+  // 1. Scroll-collapsing top navigation + "+" expand/drawer
   var header = document.querySelector('[data-site-header]');
   var menuBtn = document.querySelector('[data-menu-toggle]');
   var drawer = document.getElementById('nav-drawer');
 
   function updateHeaderScroll() {
     if (!header) return;
-    if (window.scrollY > 72) {
+    if (window.scrollY > 48) {
       header.classList.add('is-scrolled');
     } else {
       header.classList.remove('is-scrolled');
@@ -43,36 +43,63 @@
     });
   }
 
-  // 2. Scroll-choreographed Hero progress (--hero-p from 0 to 1 on desktop)
+  // 2. Smooth 60fps Lerp Scroll Choreography across ALL viewports (desktop, tablet, mobile)
   var heroTrack = document.querySelector('[data-hero-track]');
-  var tickScheduled = false;
+  var targetP = 0;
+  var currentP = 0;
+  var rafId = null;
 
-  function updateScrollChoreography() {
-    tickScheduled = false;
+  function computeTargetP() {
     updateHeaderScroll();
-
-    if (!heroTrack || prefersReducedMotion || window.innerWidth < 960) {
-      document.documentElement.style.setProperty('--hero-p', '0');
+    if (!heroTrack || prefersReducedMotion) {
+      targetP = 0;
       return;
     }
-
     var rect = heroTrack.getBoundingClientRect();
     var scrollable = Math.max(1, heroTrack.offsetHeight - window.innerHeight);
-    var p = Math.min(1, Math.max(0, -rect.top / scrollable));
-    document.documentElement.style.setProperty('--hero-p', p.toFixed(4));
+    targetP = Math.min(1, Math.max(0, -rect.top / scrollable));
   }
 
-  window.addEventListener('scroll', function () {
-    if (!tickScheduled) {
-      tickScheduled = true;
-      window.requestAnimationFrame(updateScrollChoreography);
+  function applyP(p) {
+    document.documentElement.style.setProperty('--hero-p', p.toFixed(4));
+    if (typeof window.QuizRibbonSetProgress === 'function') {
+      window.QuizRibbonSetProgress(p);
     }
-  }, { passive: true });
-  window.addEventListener('resize', updateScrollChoreography);
-  updateScrollChoreography();
+  }
 
-  // 3. Scroll reveal for [data-reveal] blocks
-  var revealEls = document.querySelectorAll('[data-reveal]');
+  function stepLerp() {
+    var diff = targetP - currentP;
+    if (Math.abs(diff) < 0.001) {
+      currentP = targetP;
+      applyP(currentP);
+      rafId = null;
+      return;
+    }
+    currentP += diff * 0.16;
+    applyP(currentP);
+    rafId = window.requestAnimationFrame(stepLerp);
+  }
+
+  function onScrollOrResize() {
+    computeTargetP();
+    if (prefersReducedMotion) {
+      currentP = 0;
+      applyP(0);
+      return;
+    }
+    if (!rafId) {
+      rafId = window.requestAnimationFrame(stepLerp);
+    }
+  }
+
+  window.addEventListener('scroll', onScrollOrResize, { passive: true });
+  window.addEventListener('resize', onScrollOrResize);
+  computeTargetP();
+  currentP = targetP;
+  applyP(currentP);
+
+  // 3. Scroll reveal for [data-reveal] and [data-poster-reveal]
+  var revealEls = document.querySelectorAll('[data-reveal], [data-poster-reveal]');
   if ('IntersectionObserver' in window && !prefersReducedMotion) {
     var observer = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
@@ -118,39 +145,20 @@
     });
   }
 
-  // 5. Mobile / Tablet deck carousel controls
+  // 5. Deck pagination dots
   var deckViewport = document.querySelector('[data-deck]');
-  var deckPrev = document.querySelector('[data-deck-prev]');
-  var deckNext = document.querySelector('[data-deck-next]');
   var deckDots = document.querySelectorAll('[data-dot]');
 
   if (deckViewport && deckDots.length) {
-    function scrollToCard(idx) {
-      var cards = deckViewport.querySelectorAll('.deck-card');
-      var target = cards[idx];
-      if (!target) return;
-      deckViewport.scrollTo({ left: target.offsetLeft - deckViewport.offsetLeft, behavior: prefersReducedMotion ? 'auto' : 'smooth' });
-    }
-
     deckDots.forEach(function (dot) {
       dot.addEventListener('click', function () {
-        scrollToCard(Number(dot.getAttribute('data-dot')));
+        var idx = Number(dot.getAttribute('data-dot'));
+        var cards = deckViewport.querySelectorAll('.deck-card');
+        var target = cards[idx];
+        if (!target) return;
+        deckViewport.scrollTo({ left: target.offsetLeft - deckViewport.offsetLeft, behavior: prefersReducedMotion ? 'auto' : 'smooth' });
       });
     });
-
-    if (deckPrev) {
-      deckPrev.addEventListener('click', function () {
-        var active = Array.from(deckDots).findIndex(function (d) { return d.classList.contains('is-active'); });
-        scrollToCard(Math.max(0, active - 1));
-      });
-    }
-
-    if (deckNext) {
-      deckNext.addEventListener('click', function () {
-        var active = Array.from(deckDots).findIndex(function (d) { return d.classList.contains('is-active'); });
-        scrollToCard(Math.min(deckDots.length - 1, active + 1));
-      });
-    }
 
     deckViewport.addEventListener('scroll', function () {
       var cards = deckViewport.querySelectorAll('.deck-card');
