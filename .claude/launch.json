@@ -7,6 +7,12 @@
       "runtimeArgs": ["--watch", "server/index.js"],
       "port": 3000,
       "autoPort": true
+    },
+    {
+      "name": "Sito vetrina (statico)",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "4173", "--bind", "127.0.0.1"],
+      "port": 4173
     }
   ]
 }

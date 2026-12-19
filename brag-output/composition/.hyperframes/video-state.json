@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "6c886349-3561-4ca3-a3c2-1a9b1e57d91e",
-  "currentRevision": "0efa5cac-6602-4c73-a699-03557c064c75",
+  "currentRevision": "d8e38260-0db0-4d9e-adc5-118bc67ef7bc",
   "pendingChanges": false,
   "files": {
     "AGENTS.md": {
@@ -93,12 +93,12 @@
       "content": "C:\\Users\\franc\\.cache\\hyperframes\\history\\6c886349-3561-4ca3-a3c2-1a9b1e57d91e\\blobs\\dd\\dd7d936eddf250c297e6c103c7d2418645024e68e32cc6659db55faa156c342b"
     },
     "compositions/endcard.html": {
-      "hash": "eb26943d3b0c50c8317254d111aa9750fb06079a6e24955edeb51d432526db94",
-      "content": "C:\\Users\\franc\\.cache\\hyperframes\\history\\6c886349-3561-4ca3-a3c2-1a9b1e57d91e\\blobs\\eb\\eb26943d3b0c50c8317254d111aa9750fb06079a6e24955edeb51d432526db94"
+      "hash": "939003360de4ab203cb315b4e86a2f4f2f9279ce5d46d38e38c48a524f919aca",
+      "content": "C:\\Users\\franc\\.cache\\hyperframes\\history\\6c886349-3561-4ca3-a3c2-1a9b1e57d91e\\blobs\\93\\939003360de4ab203cb315b4e86a2f4f2f9279ce5d46d38e38c48a524f919aca"
     },
     "compositions/flow.html": {
-      "hash": "d5a2927638dd76c65b1ebcba627f5fd392008111696d2d1c200f998e7237e0f2",
-      "content": "C:\\Users\\franc\\.cache\\hyperframes\\history\\6c886349-3561-4ca3-a3c2-1a9b1e57d91e\\blobs\\d5\\d5a2927638dd76c65b1ebcba627f5fd392008111696d2d1c200f998e7237e0f2"
+      "hash": "685e8d406e783859eefafd61949a96c357560a45a30cc1e246811be1cd924a3b",
+      "content": "C:\\Users\\franc\\.cache\\hyperframes\\history\\6c886349-3561-4ca3-a3c2-1a9b1e57d91e\\blobs\\68\\685e8d406e783859eefafd61949a96c357560a45a30cc1e246811be1cd924a3b"
     },
     "compositions/hook.html": {
       "hash": "c3c455e5cce7f669c36fc866953ef6c849276a7308429b2c048cedbd0c675410",
@@ -109,16 +109,16 @@
       "content": "C:\\Users\\franc\\.cache\\hyperframes\\history\\6c886349-3561-4ca3-a3c2-1a9b1e57d91e\\blobs\\7b\\7b1902d0d1a4a08f572c5082866989d66e10c9f7da84ab14989d4aac21bf1d03"
     },
     "compositions/podium.html": {
-      "hash": "34f7db5d424fb3596e0e8304ae0e1a805af8d14ec2e32e6894615b6763ab4a98",
-      "content": "C:\\Users\\franc\\.cache\\hyperframes\\history\\6c886349-3561-4ca3-a3c2-1a9b1e57d91e\\blobs\\34\\34f7db5d424fb3596e0e8304ae0e1a805af8d14ec2e32e6894615b6763ab4a98"
+      "hash": "45ffb293cb2365c8145285bb593e39214ece692c3f3f1b1bedb60b807b432d34",
+      "content": "C:\\Users\\franc\\.cache\\hyperframes\\history\\6c886349-3561-4ca3-a3c2-1a9b1e57d91e\\blobs\\45\\45ffb293cb2365c8145285bb593e39214ece692c3f3f1b1bedb60b807b432d34"
     },
     "hyperframes.json": {
       "hash": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
       "content": "C:\\Users\\franc\\.cache\\hyperframes\\history\\6c886349-3561-4ca3-a3c2-1a9b1e57d91e\\blobs\\53\\53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
     },
     "index.html": {
-      "hash": "efa46d48277803e582f6e271d0ef0b27710db047d0266b6f7c75c88ee07912ad",
-      "content": "C:\\Users\\franc\\.cache\\hyperframes\\history\\6c886349-3561-4ca3-a3c2-1a9b1e57d91e\\blobs\\ef\\efa46d48277803e582f6e271d0ef0b27710db047d0266b6f7c75c88ee07912ad"
+      "hash": "ad43a307176e373ecd89b029fe738d75f86a5f1282cac440066cba54326c7218",
+      "content": "C:\\Users\\franc\\.cache\\hyperframes\\history\\6c886349-3561-4ca3-a3c2-1a9b1e57d91e\\blobs\\ad\\ad43a307176e373ecd89b029fe738d75f86a5f1282cac440066cba54326c7218"
     },
     "meta.json": {
       "hash": "e4042082c0aa057b36aefb5b4c999fa1169dee0006f73911f6521852b9976b10",
@@ -137,8 +137,8 @@
       "content": "C:\\Users\\franc\\.cache\\hyperframes\\history\\6c886349-3561-4ca3-a3c2-1a9b1e57d91e\\blobs\\ce\\ce9c226e6b919cd47af96bb64879e28f8c8acb0ef7eccdb5c8a12b2f50e1d2c1"
     },
     "assets/footage/sala-podium.mp4": {
-      "hash": "97482892f83e3f17be2844a196b9467de58717380a89aa0b28ff6dff7d968fd9",
-      "content": "C:\\Users\\franc\\.cache\\hyperframes\\history\\6c886349-3561-4ca3-a3c2-1a9b1e57d91e\\blobs\\97\\97482892f83e3f17be2844a196b9467de58717380a89aa0b28ff6dff7d968fd9"
+      "hash": "294aa461feb76df7fc3792188738bded2f760259ddd6e825c24017fa68045a0e",
+      "content": "C:\\Users\\franc\\.cache\\hyperframes\\history\\6c886349-3561-4ca3-a3c2-1a9b1e57d91e\\blobs\\29\\294aa461feb76df7fc3792188738bded2f760259ddd6e825c24017fa68045a0e"
     },
     "assets/footage/sala-question.mp4": {
       "hash": "5dde716504e14fc70e7307d1ba24267f0bab6bd986b63302fa2158be7ab2ae21",
@@ -147,6 +147,18 @@
     "assets/music/happy-beats-business-moves-vol-1-by-ende-dot-app.mp3": {
       "hash": "aa56ab1cdcbef6b05566c6a7c114323078580ccf6a740a9e6c6b6c4b40b4389f",
       "content": "C:\\Users\\franc\\.cache\\hyperframes\\history\\6c886349-3561-4ca3-a3c2-1a9b1e57d91e\\blobs\\aa\\aa56ab1cdcbef6b05566c6a7c114323078580ccf6a740a9e6c6b6c4b40b4389f"
+    },
+    "assets/footage/sala-cup-curtain.mp4": {
+      "hash": "f35b2fd4b9e5f45dab771aab3639abcdabe582f2f2cb2959695cca95ed778dc8",
+      "content": "C:\\Users\\franc\\.cache\\hyperframes\\history\\6c886349-3561-4ca3-a3c2-1a9b1e57d91e\\blobs\\f3\\f35b2fd4b9e5f45dab771aab3639abcdabe582f2f2cb2959695cca95ed778dc8"
+    },
+    "assets/footage/sala-cup-shuffle.mp4": {
+      "hash": "dbea505818fa904a4a6e6e25bfcfcee9a67087351369f9088dc7035345e68434",
+      "content": "C:\\Users\\franc\\.cache\\hyperframes\\history\\6c886349-3561-4ca3-a3c2-1a9b1e57d91e\\blobs\\db\\dbea505818fa904a4a6e6e25bfcfcee9a67087351369f9088dc7035345e68434"
+    },
+    "assets/footage/sala-cup-wheel.mp4": {
+      "hash": "2d75fbaddfa161b57f31a27ae26d2254934206847180e65353b509e65fa43c66",
+      "content": "C:\\Users\\franc\\.cache\\hyperframes\\history\\6c886349-3561-4ca3-a3c2-1a9b1e57d91e\\blobs\\2d\\2d75fbaddfa161b57f31a27ae26d2254934206847180e65353b509e65fa43c66"
     }
   },
   "revisions": {
@@ -183,19 +195,72 @@
           "after": "C:\\Users\\franc\\.cache\\hyperframes\\history\\6c886349-3561-4ca3-a3c2-1a9b1e57d91e\\blobs\\ef\\efa46d48277803e582f6e271d0ef0b27710db047d0266b6f7c75c88ee07912ad"
         }
       }
+    },
+    "5e20e75f-666c-4184-a813-ef7e8007056a": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795891569073,
+      "endedAt": 1795891569277,
+      "files": {
+        "assets/footage/sala-podium.mp4": {
+          "before": "C:\\Users\\franc\\.cache\\hyperframes\\history\\6c886349-3561-4ca3-a3c2-1a9b1e57d91e\\blobs\\97\\97482892f83e3f17be2844a196b9467de58717380a89aa0b28ff6dff7d968fd9",
+          "after": "C:\\Users\\franc\\.cache\\hyperframes\\history\\6c886349-3561-4ca3-a3c2-1a9b1e57d91e\\blobs\\29\\294aa461feb76df7fc3792188738bded2f760259ddd6e825c24017fa68045a0e"
+        },
+        "compositions/podium.html": {
+          "before": "C:\\Users\\franc\\.cache\\hyperframes\\history\\6c886349-3561-4ca3-a3c2-1a9b1e57d91e\\blobs\\34\\34f7db5d424fb3596e0e8304ae0e1a805af8d14ec2e32e6894615b6763ab4a98",
+          "after": "C:\\Users\\franc\\.cache\\hyperframes\\history\\6c886349-3561-4ca3-a3c2-1a9b1e57d91e\\blobs\\45\\45ffb293cb2365c8145285bb593e39214ece692c3f3f1b1bedb60b807b432d34"
+        },
+        "index.html": {
+          "before": "C:\\Users\\franc\\.cache\\hyperframes\\history\\6c886349-3561-4ca3-a3c2-1a9b1e57d91e\\blobs\\ef\\efa46d48277803e582f6e271d0ef0b27710db047d0266b6f7c75c88ee07912ad",
+          "after": "C:\\Users\\franc\\.cache\\hyperframes\\history\\6c886349-3561-4ca3-a3c2-1a9b1e57d91e\\blobs\\ad\\ad43a307176e373ecd89b029fe738d75f86a5f1282cac440066cba54326c7218"
+        }
+      }
+    },
+    "d8e38260-0db0-4d9e-adc5-118bc67ef7bc": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795892520795,
+      "endedAt": 1795892520952,
+      "files": {
+        "assets/footage/sala-cup-curtain.mp4": {
+          "before": null,
+          "after": "C:\\Users\\franc\\.cache\\hyperframes\\history\\6c886349-3561-4ca3-a3c2-1a9b1e57d91e\\blobs\\f3\\f35b2fd4b9e5f45dab771aab3639abcdabe582f2f2cb2959695cca95ed778dc8"
+        },
+        "assets/footage/sala-cup-shuffle.mp4": {
+          "before": null,
+          "after": "C:\\Users\\franc\\.cache\\hyperframes\\history\\6c886349-3561-4ca3-a3c2-1a9b1e57d91e\\blobs\\db\\dbea505818fa904a4a6e6e25bfcfcee9a67087351369f9088dc7035345e68434"
+        },
+        "assets/footage/sala-cup-wheel.mp4": {
+          "before": null,
+          "after": "C:\\Users\\franc\\.cache\\hyperframes\\history\\6c886349-3561-4ca3-a3c2-1a9b1e57d91e\\blobs\\2d\\2d75fbaddfa161b57f31a27ae26d2254934206847180e65353b509e65fa43c66"
+        },
+        "compositions/endcard.html": {
+          "before": "C:\\Users\\franc\\.cache\\hyperframes\\history\\6c886349-3561-4ca3-a3c2-1a9b1e57d91e\\blobs\\eb\\eb26943d3b0c50c8317254d111aa9750fb06079a6e24955edeb51d432526db94",
+          "after": "C:\\Users\\franc\\.cache\\hyperframes\\history\\6c886349-3561-4ca3-a3c2-1a9b1e57d91e\\blobs\\93\\939003360de4ab203cb315b4e86a2f4f2f9279ce5d46d38e38c48a524f919aca"
+        },
+        "compositions/flow.html": {
+          "before": "C:\\Users\\franc\\.cache\\hyperframes\\history\\6c886349-3561-4ca3-a3c2-1a9b1e57d91e\\blobs\\d5\\d5a2927638dd76c65b1ebcba627f5fd392008111696d2d1c200f998e7237e0f2",
+          "after": "C:\\Users\\franc\\.cache\\hyperframes\\history\\6c886349-3561-4ca3-a3c2-1a9b1e57d91e\\blobs\\68\\685e8d406e783859eefafd61949a96c357560a45a30cc1e246811be1cd924a3b"
+        }
+      }
     }
   },
   "checks": {
     "latest": {
-      "revision": "66a3d332-8de9-45d4-b93a-82449d16dfc1",
-      "id": "8f921fff-44db-4f3d-9616-69db7c30d57f"
+      "revision": "d8e38260-0db0-4d9e-adc5-118bc67ef7bc",
+      "id": "4c6d1631-bd1b-4be6-8bef-258e7b45670d"
     },
     "revisions": {
       "66a3d332-8de9-45d4-b93a-82449d16dfc1": [
         {
           "id": "8f921fff-44db-4f3d-9616-69db7c30d57f",
           "scope": "project",
-          "report": "D:\\PROGETTI\\Quiz-Arena-Codebase\\brag-output\\composition\\.hyperframes\\artifacts\\checks\\8f921fff-44db-4f3d-9616-69db7c30d57f.json",
           "metadata": {
             "ok": true,
             "browserSkipped": false,
@@ -224,6 +289,82 @@
           "contentHash": "f61a117e5ed6c232e8f9cd8f5fe929e38a87030eea26ff68ee40d4ce41184643",
           "revision": "66a3d332-8de9-45d4-b93a-82449d16dfc1",
           "inputFingerprint": "bdbb88dac9775951e84a2dc0657f0d071ba575dfe29d430ac3911c19c98881ac",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "bc769c08-93db-4da0-a4b1-a727fd32ffed"
+        }
+      ],
+      "5e20e75f-666c-4184-a813-ef7e8007056a": [
+        {
+          "id": "f90cd100-f30e-4079-85ba-c0343eaa4231",
+          "scope": "project",
+          "report": "D:\\PROGETTI\\Quiz-Arena-Codebase\\brag-output\\composition\\.hyperframes\\artifacts\\checks\\f90cd100-f30e-4079-85ba-c0343eaa4231.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1795891603711,
+          "contentHash": "f61a117e5ed6c232e8f9cd8f5fe929e38a87030eea26ff68ee40d4ce41184643",
+          "revision": "5e20e75f-666c-4184-a813-ef7e8007056a",
+          "inputFingerprint": "a0f813ebd4eab1f5cb18c50456c9f740db9ff5663387c6e25a711a71a51d4028",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "d8e38260-0db0-4d9e-adc5-118bc67ef7bc": [
+        {
+          "id": "4c6d1631-bd1b-4be6-8bef-258e7b45670d",
+          "scope": "project",
+          "report": "D:\\PROGETTI\\Quiz-Arena-Codebase\\brag-output\\composition\\.hyperframes\\artifacts\\checks\\4c6d1631-bd1b-4be6-8bef-258e7b45670d.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1795892544343,
+          "contentHash": "00d7bcd03c6cb26cc74d76ac40b666e206f360507391a4e09f22fcb07134c44f",
+          "revision": "d8e38260-0db0-4d9e-adc5-118bc67ef7bc",
+          "inputFingerprint": "eba571911d993f49f52a1454ec2124735ba3abdb75084589702f97035098f39d",
           "inputScope": "local-project-files",
           "attribution": "recorded-revision"
         }
@@ -268,16 +409,12 @@
     ]
   },
   "snapshots": {
-    "latest": {
-      "revision": "66a3d332-8de9-45d4-b93a-82449d16dfc1",
-      "id": "57e5813e-2695-49b9-ad56-ffd2ff092bc9-22"
-    },
+    "latest": null,
     "revisions": {
       "66a3d332-8de9-45d4-b93a-82449d16dfc1": [
         {
           "scope": "full",
           "id": "57e5813e-2695-49b9-ad56-ffd2ff092bc9-0",
-          "image": "D:\\PROGETTI\\Quiz-Arena-Codebase\\brag-output\\composition\\.hyperframes\\artifacts\\snapshots\\55ce183b-e34e-4c97-8aa1-bd17eda236f6\\frame-00-at-0.3s.png",
           "time": 0.3,
           "metadata": {
             "width": 1920,
@@ -292,12 +429,13 @@
           "revision": "66a3d332-8de9-45d4-b93a-82449d16dfc1",
           "inputFingerprint": "bdbb88dac9775951e84a2dc0657f0d071ba575dfe29d430ac3911c19c98881ac",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "bc769c08-93db-4da0-a4b1-a727fd32ffed"
         },
         {
           "scope": "full",
           "id": "57e5813e-2695-49b9-ad56-ffd2ff092bc9-1",
-          "image": "D:\\PROGETTI\\Quiz-Arena-Codebase\\brag-output\\composition\\.hyperframes\\artifacts\\snapshots\\55ce183b-e34e-4c97-8aa1-bd17eda236f6\\frame-01-at-0.9s.png",
           "time": 0.9,
           "metadata": {
             "width": 1920,
@@ -312,12 +450,13 @@
           "revision": "66a3d332-8de9-45d4-b93a-82449d16dfc1",
           "inputFingerprint": "bdbb88dac9775951e84a2dc0657f0d071ba575dfe29d430ac3911c19c98881ac",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "bc769c08-93db-4da0-a4b1-a727fd32ffed"
         },
         {
           "scope": "full",
           "id": "57e5813e-2695-49b9-ad56-ffd2ff092bc9-2",
-          "image": "D:\\PROGETTI\\Quiz-Arena-Codebase\\brag-output\\composition\\.hyperframes\\artifacts\\snapshots\\55ce183b-e34e-4c97-8aa1-bd17eda236f6\\frame-02-at-3.2s.png",
           "time": 3.2,
           "metadata": {
             "width": 1920,
@@ -332,12 +471,13 @@
           "revision": "66a3d332-8de9-45d4-b93a-82449d16dfc1",
           "inputFingerprint": "bdbb88dac9775951e84a2dc0657f0d071ba575dfe29d430ac3911c19c98881ac",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "bc769c08-93db-4da0-a4b1-a727fd32ffed"
         },
         {
           "scope": "full",
           "id": "57e5813e-2695-49b9-ad56-ffd2ff092bc9-3",
-          "image": "D:\\PROGETTI\\Quiz-Arena-Codebase\\brag-output\\composition\\.hyperframes\\artifacts\\snapshots\\55ce183b-e34e-4c97-8aa1-bd17eda236f6\\frame-03-at-3.9s.png",
           "time": 3.9,
           "metadata": {
             "width": 1920,
@@ -352,12 +492,13 @@
           "revision": "66a3d332-8de9-45d4-b93a-82449d16dfc1",
           "inputFingerprint": "bdbb88dac9775951e84a2dc0657f0d071ba575dfe29d430ac3911c19c98881ac",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "bc769c08-93db-4da0-a4b1-a727fd32ffed"
         },
         {
           "scope": "full",
           "id": "57e5813e-2695-49b9-ad56-ffd2ff092bc9-4",
-          "image": "D:\\PROGETTI\\Quiz-Arena-Codebase\\brag-output\\composition\\.hyperframes\\artifacts\\snapshots\\55ce183b-e34e-4c97-8aa1-bd17eda236f6\\frame-04-at-4.7s.png",
           "time": 4.7,
           "metadata": {
             "width": 1920,
@@ -372,12 +513,13 @@
           "revision": "66a3d332-8de9-45d4-b93a-82449d16dfc1",
           "inputFingerprint": "bdbb88dac9775951e84a2dc0657f0d071ba575dfe29d430ac3911c19c98881ac",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "bc769c08-93db-4da0-a4b1-a727fd32ffed"
         },
         {
           "scope": "full",
           "id": "57e5813e-2695-49b9-ad56-ffd2ff092bc9-5",
-          "image": "D:\\PROGETTI\\Quiz-Arena-Codebase\\brag-output\\composition\\.hyperframes\\artifacts\\snapshots\\55ce183b-e34e-4c97-8aa1-bd17eda236f6\\frame-05-at-5.8s.png",
           "time": 5.8,
           "metadata": {
             "width": 1920,
@@ -392,12 +534,13 @@
           "revision": "66a3d332-8de9-45d4-b93a-82449d16dfc1",
           "inputFingerprint": "bdbb88dac9775951e84a2dc0657f0d071ba575dfe29d430ac3911c19c98881ac",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "bc769c08-93db-4da0-a4b1-a727fd32ffed"
         },
         {
           "scope": "full",
           "id": "57e5813e-2695-49b9-ad56-ffd2ff092bc9-6",
-          "image": "D:\\PROGETTI\\Quiz-Arena-Codebase\\brag-output\\composition\\.hyperframes\\artifacts\\snapshots\\55ce183b-e34e-4c97-8aa1-bd17eda236f6\\frame-06-at-7s.png",
           "time": 7,
           "metadata": {
             "width": 1920,
@@ -412,12 +555,13 @@
           "revision": "66a3d332-8de9-45d4-b93a-82449d16dfc1",
           "inputFingerprint": "bdbb88dac9775951e84a2dc0657f0d071ba575dfe29d430ac3911c19c98881ac",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "bc769c08-93db-4da0-a4b1-a727fd32ffed"
         },
         {
           "scope": "full",
           "id": "57e5813e-2695-49b9-ad56-ffd2ff092bc9-7",
-          "image": "D:\\PROGETTI\\Quiz-Arena-Codebase\\brag-output\\composition\\.hyperframes\\artifacts\\snapshots\\55ce183b-e34e-4c97-8aa1-bd17eda236f6\\frame-07-at-8.3s.png",
           "time": 8.3,
           "metadata": {
             "width": 1920,
@@ -432,12 +576,13 @@
           "revision": "66a3d332-8de9-45d4-b93a-82449d16dfc1",
           "inputFingerprint": "bdbb88dac9775951e84a2dc0657f0d071ba575dfe29d430ac3911c19c98881ac",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "bc769c08-93db-4da0-a4b1-a727fd32ffed"
         },
         {
           "scope": "full",
           "id": "57e5813e-2695-49b9-ad56-ffd2ff092bc9-8",
-          "image": "D:\\PROGETTI\\Quiz-Arena-Codebase\\brag-output\\composition\\.hyperframes\\artifacts\\snapshots\\55ce183b-e34e-4c97-8aa1-bd17eda236f6\\frame-08-at-9.4s.png",
           "time": 9.4,
           "metadata": {
             "width": 1920,
@@ -452,12 +597,13 @@
           "revision": "66a3d332-8de9-45d4-b93a-82449d16dfc1",
           "inputFingerprint": "bdbb88dac9775951e84a2dc0657f0d071ba575dfe29d430ac3911c19c98881ac",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "bc769c08-93db-4da0-a4b1-a727fd32ffed"
         },
         {
           "scope": "full",
           "id": "57e5813e-2695-49b9-ad56-ffd2ff092bc9-9",
-          "image": "D:\\PROGETTI\\Quiz-Arena-Codebase\\brag-output\\composition\\.hyperframes\\artifacts\\snapshots\\55ce183b-e34e-4c97-8aa1-bd17eda236f6\\frame-09-at-10.6s.png",
           "time": 10.6,
           "metadata": {
             "width": 1920,
@@ -472,12 +618,13 @@
           "revision": "66a3d332-8de9-45d4-b93a-82449d16dfc1",
           "inputFingerprint": "bdbb88dac9775951e84a2dc0657f0d071ba575dfe29d430ac3911c19c98881ac",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "bc769c08-93db-4da0-a4b1-a727fd32ffed"
         },
         {
           "scope": "full",
           "id": "57e5813e-2695-49b9-ad56-ffd2ff092bc9-10",
-          "image": "D:\\PROGETTI\\Quiz-Arena-Codebase\\brag-output\\composition\\.hyperframes\\artifacts\\snapshots\\55ce183b-e34e-4c97-8aa1-bd17eda236f6\\frame-10-at-11.2s.png",
           "time": 11.2,
           "metadata": {
             "width": 1920,
@@ -492,12 +639,13 @@
           "revision": "66a3d332-8de9-45d4-b93a-82449d16dfc1",
           "inputFingerprint": "bdbb88dac9775951e84a2dc0657f0d071ba575dfe29d430ac3911c19c98881ac",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "bc769c08-93db-4da0-a4b1-a727fd32ffed"
         },
         {
           "scope": "full",
           "id": "57e5813e-2695-49b9-ad56-ffd2ff092bc9-11",
-          "image": "D:\\PROGETTI\\Quiz-Arena-Codebase\\brag-output\\composition\\.hyperframes\\artifacts\\snapshots\\55ce183b-e34e-4c97-8aa1-bd17eda236f6\\frame-11-at-12.4s.png",
           "time": 12.4,
           "metadata": {
             "width": 1920,
@@ -512,12 +660,13 @@
           "revision": "66a3d332-8de9-45d4-b93a-82449d16dfc1",
           "inputFingerprint": "bdbb88dac9775951e84a2dc0657f0d071ba575dfe29d430ac3911c19c98881ac",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "bc769c08-93db-4da0-a4b1-a727fd32ffed"
         },
         {
           "scope": "full",
           "id": "57e5813e-2695-49b9-ad56-ffd2ff092bc9-12",
-          "image": "D:\\PROGETTI\\Quiz-Arena-Codebase\\brag-output\\composition\\.hyperframes\\artifacts\\snapshots\\55ce183b-e34e-4c97-8aa1-bd17eda236f6\\frame-12-at-13.6s.png",
           "time": 13.6,
           "metadata": {
             "width": 1920,
@@ -532,12 +681,13 @@
           "revision": "66a3d332-8de9-45d4-b93a-82449d16dfc1",
           "inputFingerprint": "bdbb88dac9775951e84a2dc0657f0d071ba575dfe29d430ac3911c19c98881ac",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "bc769c08-93db-4da0-a4b1-a727fd32ffed"
         },
         {
           "scope": "full",
           "id": "57e5813e-2695-49b9-ad56-ffd2ff092bc9-13",
-          "image": "D:\\PROGETTI\\Quiz-Arena-Codebase\\brag-output\\composition\\.hyperframes\\artifacts\\snapshots\\55ce183b-e34e-4c97-8aa1-bd17eda236f6\\frame-13-at-14s.png",
           "time": 14,
           "metadata": {
             "width": 1920,
@@ -552,12 +702,13 @@
           "revision": "66a3d332-8de9-45d4-b93a-82449d16dfc1",
           "inputFingerprint": "bdbb88dac9775951e84a2dc0657f0d071ba575dfe29d430ac3911c19c98881ac",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "bc769c08-93db-4da0-a4b1-a727fd32ffed"
         },
         {
           "scope": "full",
           "id": "57e5813e-2695-49b9-ad56-ffd2ff092bc9-14",
-          "image": "D:\\PROGETTI\\Quiz-Arena-Codebase\\brag-output\\composition\\.hyperframes\\artifacts\\snapshots\\55ce183b-e34e-4c97-8aa1-bd17eda236f6\\frame-14-at-14.8s.png",
           "time": 14.8,
           "metadata": {
             "width": 1920,
@@ -572,12 +723,13 @@
           "revision": "66a3d332-8de9-45d4-b93a-82449d16dfc1",
           "inputFingerprint": "bdbb88dac9775951e84a2dc0657f0d071ba575dfe29d430ac3911c19c98881ac",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "bc769c08-93db-4da0-a4b1-a727fd32ffed"
         },
         {
           "scope": "full",
           "id": "57e5813e-2695-49b9-ad56-ffd2ff092bc9-15",
-          "image": "D:\\PROGETTI\\Quiz-Arena-Codebase\\brag-output\\composition\\.hyperframes\\artifacts\\snapshots\\55ce183b-e34e-4c97-8aa1-bd17eda236f6\\frame-15-at-16.3s.png",
           "time": 16.3,
           "metadata": {
             "width": 1920,
@@ -592,12 +744,13 @@
           "revision": "66a3d332-8de9-45d4-b93a-82449d16dfc1",
           "inputFingerprint": "bdbb88dac9775951e84a2dc0657f0d071ba575dfe29d430ac3911c19c98881ac",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "bc769c08-93db-4da0-a4b1-a727fd32ffed"
         },
         {
           "scope": "full",
           "id": "57e5813e-2695-49b9-ad56-ffd2ff092bc9-16",
-          "image": "D:\\PROGETTI\\Quiz-Arena-Codebase\\brag-output\\composition\\.hyperframes\\artifacts\\snapshots\\55ce183b-e34e-4c97-8aa1-bd17eda236f6\\frame-16-at-17.3s.png",
           "time": 17.3,
           "metadata": {
             "width": 1920,
@@ -612,12 +765,13 @@
           "revision": "66a3d332-8de9-45d4-b93a-82449d16dfc1",
           "inputFingerprint": "bdbb88dac9775951e84a2dc0657f0d071ba575dfe29d430ac3911c19c98881ac",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "bc769c08-93db-4da0-a4b1-a727fd32ffed"
         },
         {
           "scope": "full",
           "id": "57e5813e-2695-49b9-ad56-ffd2ff092bc9-17",
-          "image": "D:\\PROGETTI\\Quiz-Arena-Codebase\\brag-output\\composition\\.hyperframes\\artifacts\\snapshots\\55ce183b-e34e-4c97-8aa1-bd17eda236f6\\frame-17-at-18.6s.png",
           "time": 18.6,
           "metadata": {
             "width": 1920,
@@ -632,12 +786,13 @@
           "revision": "66a3d332-8de9-45d4-b93a-82449d16dfc1",
           "inputFingerprint": "bdbb88dac9775951e84a2dc0657f0d071ba575dfe29d430ac3911c19c98881ac",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "bc769c08-93db-4da0-a4b1-a727fd32ffed"
         },
         {
           "scope": "full",
           "id": "57e5813e-2695-49b9-ad56-ffd2ff092bc9-18",
-          "image": "D:\\PROGETTI\\Quiz-Arena-Codebase\\brag-output\\composition\\.hyperframes\\artifacts\\snapshots\\55ce183b-e34e-4c97-8aa1-bd17eda236f6\\frame-18-at-20.4s.png",
           "time": 20.4,
           "metadata": {
             "width": 1920,
@@ -652,12 +807,13 @@
           "revision": "66a3d332-8de9-45d4-b93a-82449d16dfc1",
           "inputFingerprint": "bdbb88dac9775951e84a2dc0657f0d071ba575dfe29d430ac3911c19c98881ac",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "bc769c08-93db-4da0-a4b1-a727fd32ffed"
         },
         {
           "scope": "full",
           "id": "57e5813e-2695-49b9-ad56-ffd2ff092bc9-19",
-          "image": "D:\\PROGETTI\\Quiz-Arena-Codebase\\brag-output\\composition\\.hyperframes\\artifacts\\snapshots\\55ce183b-e34e-4c97-8aa1-bd17eda236f6\\frame-19-at-21.45s.png",
           "time": 21.45,
           "metadata": {
             "width": 1920,
@@ -672,12 +828,13 @@
           "revision": "66a3d332-8de9-45d4-b93a-82449d16dfc1",
           "inputFingerprint": "bdbb88dac9775951e84a2dc0657f0d071ba575dfe29d430ac3911c19c98881ac",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "bc769c08-93db-4da0-a4b1-a727fd32ffed"
         },
         {
           "scope": "full",
           "id": "57e5813e-2695-49b9-ad56-ffd2ff092bc9-20",
-          "image": "D:\\PROGETTI\\Quiz-Arena-Codebase\\brag-output\\composition\\.hyperframes\\artifacts\\snapshots\\55ce183b-e34e-4c97-8aa1-bd17eda236f6\\frame-20-at-22.3s.png",
           "time": 22.3,
           "metadata": {
             "width": 1920,
@@ -692,12 +849,13 @@
           "revision": "66a3d332-8de9-45d4-b93a-82449d16dfc1",
           "inputFingerprint": "bdbb88dac9775951e84a2dc0657f0d071ba575dfe29d430ac3911c19c98881ac",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "bc769c08-93db-4da0-a4b1-a727fd32ffed"
         },
         {
           "scope": "full",
           "id": "57e5813e-2695-49b9-ad56-ffd2ff092bc9-21",
-          "image": "D:\\PROGETTI\\Quiz-Arena-Codebase\\brag-output\\composition\\.hyperframes\\artifacts\\snapshots\\55ce183b-e34e-4c97-8aa1-bd17eda236f6\\frame-21-at-24.3s.png",
           "time": 24.3,
           "metadata": {
             "width": 1920,
@@ -712,12 +870,13 @@
           "revision": "66a3d332-8de9-45d4-b93a-82449d16dfc1",
           "inputFingerprint": "bdbb88dac9775951e84a2dc0657f0d071ba575dfe29d430ac3911c19c98881ac",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "bc769c08-93db-4da0-a4b1-a727fd32ffed"
         },
         {
           "scope": "full",
           "id": "57e5813e-2695-49b9-ad56-ffd2ff092bc9-22",
-          "image": "D:\\PROGETTI\\Quiz-Arena-Codebase\\brag-output\\composition\\.hyperframes\\artifacts\\snapshots\\55ce183b-e34e-4c97-8aa1-bd17eda236f6\\frame-22-at-24.35s.png",
           "time": 24.35,
           "metadata": {
             "width": 1920,
@@ -732,7 +891,9 @@
           "revision": "66a3d332-8de9-45d4-b93a-82449d16dfc1",
           "inputFingerprint": "bdbb88dac9775951e84a2dc0657f0d071ba575dfe29d430ac3911c19c98881ac",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "bc769c08-93db-4da0-a4b1-a727fd32ffed"
         }
       ]
     },
@@ -740,15 +901,15 @@
   },
   "renders": {
     "latest": {
-      "id": "80a09c9c-a50e-41c3-8823-f13e61010adf",
-      "completedAt": 1794945943889,
+      "id": "5364d34c-12eb-4795-af64-5811a731801b",
+      "completedAt": 1795892800355,
       "output": "D:\\PROGETTI\\Quiz-Arena-Codebase\\brag-output\\brag.mp4",
       "status": "completed",
-      "revision": "0efa5cac-6602-4c73-a699-03557c064c75"
+      "revision": "d8e38260-0db0-4d9e-adc5-118bc67ef7bc"
     },
     "retainedRevisions": [
-      "0efa5cac-6602-4c73-a699-03557c064c75",
-      "66a3d332-8de9-45d4-b93a-82449d16dfc1"
+      "d8e38260-0db0-4d9e-adc5-118bc67ef7bc",
+      "5e20e75f-666c-4184-a813-ef7e8007056a"
     ]
   },
   "pendingArtifactCleanup": []
