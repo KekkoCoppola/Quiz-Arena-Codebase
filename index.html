@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Quiz-Zata! — La console quiz multiplayer offline per eventi dal vivo</title>
+  <title>Quiz-Zata! — Console Quiz Multiplayer Offline per Eventi dal Vivo</title>
   <meta name="description" content="Collega il box Raspberry Pi alla TV via HDMI: accende il suo Wi-Fi e tutta la sala gioca dal telefono tra domande, minigiochi dal vivo e podio in 3D. Zero internet, zero app.">
   <meta property="og:title" content="Quiz-Zata! — Quiz Multiplayer Offline per Pub, Eventi e Feste">
   <meta property="og:description" content="Console da festa e serate quiz su Raspberry Pi: 100% offline, browser mobile senza app, minigiochi cooperativi e premiazione in 3D.">
@@ -17,528 +17,637 @@
 <body>
   <a class="skip-link" href="#main">Vai al contenuto principale</a>
 
-  <!-- ═══ MARQUEE STRIP ═══════════════════════════════════════════════════ -->
-  <div class="marquee-band" aria-label="In evidenza">
+  <!-- ═══ 1. TOP MARQUEE STRIP ════════════════════════════════════════════ -->
+  <div class="marquee-band" aria-label="Annuncio prodotto">
     <div class="marquee-track">
       <span class="marquee-item">★ QUIZ-ZATA! ★ CONSOLE QUIZ OFFLINE SU RASPBERRY PI ★ ZERO INTERNET ★ ZERO APP DA SCARICARE ★ FINO A 500 GIOCATORI IN SALA ★ MINIGIOCHI &amp; PODIO 3D ★</span>
       <span class="marquee-item" aria-hidden="true">★ QUIZ-ZATA! ★ CONSOLE QUIZ OFFLINE SU RASPBERRY PI ★ ZERO INTERNET ★ ZERO APP DA SCARICARE ★ FINO A 500 GIOCATORI IN SALA ★ MINIGIOCHI &amp; PODIO 3D ★</span>
     </div>
   </div>
 
-  <!-- ═══ FLOATING PILL NAVIGATION ════════════════════════════════════════ -->
-  <header class="site-header" id="top">
-    <div class="page-shell header-bar">
-      <a class="logo-mark" href="#top" aria-label="Quiz-Zata! Home">
-        <img src="./resources/img/LogoNoBG.png" alt="Logo Quiz-Zata!" width="36" height="36">
+  <!-- ═══ 2. FLOATING COLLAPSING TOP NAVIGATION ═══════════════════════════ -->
+  <header class="site-header" id="top" data-site-header>
+    <div class="header-bar">
+      <a class="logo-mark" href="#hero" aria-label="Quiz-Zata! Torna all'inizio">
+        <svg width="26" height="26" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <text x="16" y="23" text-anchor="middle" font-family="Antonio, Impact, sans-serif" font-weight="700" font-size="22" fill="#000000">QZ</text>
+        </svg>
       </a>
 
-      <nav class="pill-nav" id="site-nav" aria-label="Navigazione principale">
-        <a class="pill-link" href="#come-funziona">Come funziona</a>
-        <a class="pill-link" href="#superfici">Le 3 superfici</a>
-        <a class="pill-link" href="#minigiochi">Minigiochi</a>
-        <a class="pill-link" href="#licenze">Licenze &amp; Kit</a>
-        <a class="pill-link" href="#faq">FAQ</a>
-      </nav>
+      <div class="header-right">
+        <nav class="pill-nav" id="site-nav" aria-label="Navigazione principale">
+          <a class="pill-link" href="#come-funziona">COME FUNZIONA</a>
+          <a class="pill-link" href="#superfici">SUPERFICI</a>
+          <a class="pill-link" href="#minigiochi">MINIGIOCHI</a>
+          <a class="pill-link" href="#licenze">LICENZE</a>
+          <a class="pill-link" href="#faq">FAQ</a>
+        </nav>
 
-      <div class="header-actions">
-        <a class="btn-filled" href="#licenze">Richiedi il kit</a>
         <button
           class="plus-menu-btn"
           type="button"
           aria-expanded="false"
-          aria-controls="mobile-drawer"
-          aria-label="Apri menu"
+          aria-controls="nav-drawer"
+          aria-label="Apri o chiudi menu di navigazione"
           data-menu-toggle
         >+</button>
+
+        <a class="btn-filled header-cta" href="#licenze">RICHIEDI KIT</a>
       </div>
     </div>
 
-    <div class="mobile-drawer" id="mobile-drawer" hidden>
-      <a class="pill-link" href="#come-funziona">Come funziona</a>
-      <a class="pill-link" href="#superfici">Le 3 superfici</a>
-      <a class="pill-link" href="#minigiochi">Minigiochi</a>
-      <a class="pill-link" href="#licenze">Licenze &amp; Kit</a>
+    <div class="nav-drawer" id="nav-drawer" hidden>
+      <a class="pill-link" href="#come-funziona">COME FUNZIONA</a>
+      <a class="pill-link" href="#superfici">LE 3 SUPERFICI</a>
+      <a class="pill-link" href="#minigiochi">MINIGIOCHI</a>
+      <a class="pill-link" href="#licenze">LICENZE &amp; KIT</a>
       <a class="pill-link" href="#faq">FAQ</a>
-      <a class="btn-filled" href="#licenze">Richiedi il kit</a>
+      <a class="btn-filled" href="#licenze">RICHIEDI IL KIT</a>
     </div>
   </header>
 
-  <main id="main">
-    <!-- ═══ BAND 1: SKY WASH HERO ═════════════════════════════════════════ -->
-    <section class="band band-sky hero-band" id="hero">
-      <div class="page-shell hero-canvas">
-        <div class="hero-poster-wrap">
-          <!-- Back 3D inflatable blue ribbon (SVG grain texture, no CSS gradient) -->
+  <main id="main" class="page-bands">
+    <!-- ═══ BAND 1: SKY WASH — STICKY HERO + DEVICE REVEAL + POSTER ═══════ -->
+    <section class="band band-sky hero-section" id="hero">
+      <!-- Scroll-choreographed sticky showcase (flows cleanly on mobile/reduced-motion) -->
+      <div class="hero-scroll-track" data-hero-track>
+        <div class="hero-sticky-stage">
+          <!-- 3D Electric Blue Ribbon (SVG stipple/grain, zero CSS gradients) -->
           <svg
-            class="ribbon ribbon-hero-back"
-            viewBox="0 0 1440 760"
+            class="hero-ribbon"
+            viewBox="0 0 1600 920"
             fill="none"
             aria-hidden="true"
+            data-hero-ribbon
             data-placeholder="render-3d-nastro"
           >
             <defs>
-              <pattern id="grain-blue-1" width="14" height="14" patternUnits="userSpaceOnUse">
+              <pattern id="grain-blue-hero" width="14" height="14" patternUnits="userSpaceOnUse">
                 <rect width="14" height="14" fill="#4da2ff" />
-                <circle cx="3" cy="4" r="1.1" fill="#000000" fill-opacity="0.12" />
-                <circle cx="10" cy="10" r="1" fill="#ffffff" fill-opacity="0.22" />
+                <circle cx="3" cy="4" r="1.2" fill="#000000" fill-opacity="0.14" />
+                <circle cx="10" cy="10" r="1.1" fill="#ffffff" fill-opacity="0.24" />
               </pattern>
             </defs>
             <path
-              d="M -90 540 C 190 640, 290 130, 560 220 C 810 305, 860 660, 1130 490 C 1310 375, 1340 120, 1540 190"
+              d="M -120 790 C 120 840, 220 210, 510 190 C 790 170, 960 720, 1280 560 C 1490 455, 1460 120, 1690 40"
               stroke="#000000"
-              stroke-width="116"
+              stroke-width="148"
               stroke-linecap="round"
             />
             <path
-              d="M -90 540 C 190 640, 290 130, 560 220 C 810 305, 860 660, 1130 490 C 1310 375, 1340 120, 1540 190"
-              stroke="url(#grain-blue-1)"
-              stroke-width="112"
+              d="M -120 790 C 120 840, 220 210, 510 190 C 790 170, 960 720, 1280 560 C 1490 455, 1460 120, 1690 40"
+              stroke="url(#grain-blue-hero)"
+              stroke-width="144"
               stroke-linecap="round"
             />
             <path
-              d="M -60 516 C 195 612, 292 112, 558 198 C 808 280, 866 632, 1126 468 C 1305 354, 1342 104, 1525 170"
+              d="M -80 760 C 135 805, 228 188, 512 168 C 788 150, 965 692, 1272 536 C 1475 434, 1458 104, 1672 24"
               stroke="#dceeff"
-              stroke-opacity="0.55"
-              stroke-width="16"
+              stroke-opacity="0.52"
+              stroke-width="18"
               stroke-linecap="round"
             />
           </svg>
 
-          <!-- Scattered hand-cut stickers around the sculptural headline -->
-          <div class="sticker-cluster" aria-hidden="true">
-            <div class="sticker sticker-ember sticker-tl">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                <path d="M13 2L4 14h7l-1 8 10-12h-7l0-8z" fill="#ffffff" stroke="#000000" stroke-width="1.5" stroke-linejoin="round"/>
-              </svg>
-              <span>ZERO INTERNET</span>
-            </div>
+          <!-- Act A: Giant wordmark + stickers pinned right over the letters -->
+          <div class="hero-act-a" data-hero-act-a>
+            <div class="wordmark-stage">
+              <h1 class="hero-wordmark" aria-label="Quiz-Zata!">QUIZ-ZATA!</h1>
 
-            <div class="sticker sticker-mint sticker-tr">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
-                <path d="M5 13l4 4L19 7" stroke="#000000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-              <span>ZERO APP</span>
-            </div>
+              <!-- Hand-cut stickers overlapping letters just like the Slush video -->
+              <div class="hero-stickers" aria-hidden="true">
+                <div class="sticker-float sticker-rocket">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M13 2L4 14h7l-1 8 10-12h-7l0-8z" fill="#ffffff" stroke="#000000" stroke-width="1.6" stroke-linejoin="round"/>
+                  </svg>
+                  <span>ZERO RETE</span>
+                </div>
 
-            <div class="sticker-coin sticker-sunburst sticker-mr" title="Premio 3D">
-              <svg width="34" height="34" viewBox="0 0 24 24" fill="none">
-                <path d="M7 4h10v5a5 5 0 0 1-10 0V4zM4 5h3v3a3 3 0 0 1-3-3zm13 0h3a3 3 0 0 1-3 3V5zM12 14v5m-4 2h8" stroke="#000000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </div>
+                <div class="sticker-float sticker-coin-mint">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                    <path d="M5 13l4 4L19 7" stroke="#000000" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
 
-            <div class="sticker sticker-violet sticker-bl">
-              <img src="./resources/img/avatars/mascot/head.png" alt="" width="34" height="34">
-              <span>RASPBERRY PI</span>
-            </div>
+                <div class="sticker-float sticker-coin-sun">
+                  <img src="./resources/img/avatars/expr/happy.png" alt="" width="44" height="44">
+                </div>
 
-            <div class="sticker sticker-lavender sticker-br">
-              <img src="./resources/img/cup-game/cup.svg" alt="" width="24" height="24">
-              <span>PODIO IN 3D</span>
+                <div class="sticker-float sticker-wallet-violet">
+                  <img src="./resources/img/cup-game/cup.svg" alt="" width="24" height="24">
+                  <span>3D LIVE</span>
+                </div>
+              </div>
             </div>
-          </div>
-
-          <!-- Giant crushed display wordmark -->
-          <div class="hero-center">
-            <div class="hero-brand-pill">
-              <img src="./resources/img/Logo.svg" alt="Quiz-Zata!" class="hero-logo-svg" width="168" height="66">
-            </div>
-
-            <h1 class="display-xl">
-              <span>QUIZ</span>
-              <span>ZATA!</span>
-            </h1>
 
             <p class="hero-tagline">
-              La console a quiz multiplayer per pub, eventi e feste private: colleghi il box all'HDMI,
-              accende il suo Wi-Fi locale e tutta la sala gioca dallo smartphone.
+              Il quiz da festa offline su Raspberry Pi. Zero app, zero internet.
             </p>
 
             <div class="hero-cta-row">
-              <a class="btn-filled btn-lg" href="#licenze">Scegli la licenza</a>
-              <a class="btn-ghost btn-lg" href="#come-funziona">Come funziona</a>
               <button class="btn-ghost btn-lg" type="button" data-open-trailer>
-                Guarda il trailer (24s)
+                GUARDA IL TRAILER (24S)
               </button>
+              <a class="btn-ghost btn-lg" href="#come-funziona">
+                <span class="btn-dot-icon" aria-hidden="true"></span>
+                SCOPRI COME FUNZIONA
+              </a>
             </div>
           </div>
 
-          <!-- Front crossing ribbon loop -->
-          <svg
-            class="ribbon ribbon-hero-front"
-            viewBox="0 0 560 220"
-            fill="none"
-            aria-hidden="true"
-          >
-            <path
-              d="M 24 172 C 130 34, 340 28, 520 148"
-              stroke="#000000"
-              stroke-width="64"
-              stroke-linecap="round"
-            />
-            <path
-              d="M 24 172 C 130 34, 340 28, 520 148"
-              stroke="url(#grain-blue-1)"
-              stroke-width="60"
-              stroke-linecap="round"
-            />
-            <path
-              d="M 38 154 C 138 30, 336 24, 504 132"
-              stroke="#dceeff"
-              stroke-opacity="0.55"
-              stroke-width="10"
-              stroke-linecap="round"
-            />
-          </svg>
-        </div>
+          <!-- Act B: Dual rising & tilting live surfaces showcase (Sala + Smartphone) -->
+          <div class="hero-act-b" data-hero-act-b aria-label="Anteprima sincronizzata Sala e Smartphone">
+            <article class="device-frame device-sala" data-device-left>
+              <div class="device-notch">
+                <span>SCHERMO SALA (/sala)</span>
+                <span>00:14</span>
+              </div>
+              <div class="device-screen device-screen-sala">
+                <div class="mock-badge-row">
+                  <span class="mock-pill mock-pill-yellow">DOMANDA 4 / 15</span>
+                  <span class="mock-pill mock-pill-teal">18 GIOCATORI</span>
+                </div>
+                <p class="mock-question">Qual è il paese più grande del mondo per superficie?</p>
+                <div class="mock-answers">
+                  <div class="mock-opt mock-opt-a">A · Cina</div>
+                  <div class="mock-opt mock-opt-b">B · Stati Uniti</div>
+                  <div class="mock-opt mock-opt-c">C · Russia ✓</div>
+                  <div class="mock-opt mock-opt-d">D · Canada</div>
+                </div>
+                <div class="mock-footer-strip">
+                  <img src="./resources/img/avatars/mascot/head.png" alt="Mascotte in sala" width="32" height="32">
+                  <span>QR: quizzata.gioca • Audio HDMI attivo</span>
+                </div>
+              </div>
+            </article>
 
-        <!-- Bottom asymmetric collage strip -->
-        <div class="hero-collage-strip">
-          <div class="collage-card collage-card-lavender">
-            <span class="sticker-tag">480 PERSONAGGI</span>
-            <strong>Avatar personalizzabili</strong>
-            <p>8 colori, 12 espressioni e 5 outfit scelti dal telefono prima di entrare in lobby.</p>
-          </div>
-
-          <div class="collage-card collage-card-white">
-            <span class="sticker-tag">FINO A 500 GIOCATORI</span>
-            <strong>Stato partita live</strong>
-            <p>Riconnessione automatica su telefono bloccato e sincronia millimetrica dei timer.</p>
-          </div>
-
-          <div class="collage-card collage-card-placeholder" data-placeholder="foto-box-pi">
-            <span class="sticker-tag">SLOT FOTO PRODOTTO</span>
-            <strong>Box Raspberry Pi Quiz-Zata!</strong>
-            <p>Spazio pronto per la foto reale del box hardware collegato alla TV del locale.</p>
+            <article class="device-frame device-phone" data-device-right>
+              <div class="device-notch">
+                <span>9:41</span>
+                <span>Wi-Fi: QuizZata</span>
+              </div>
+              <div class="device-screen device-screen-phone">
+                <div class="phone-player-head">
+                  <div class="phone-avatar-mini">
+                    <img src="./resources/img/avatars/body/sunny_yellow-sport.png" alt="" width="34" height="34">
+                    <img src="./resources/img/avatars/expr/happy.png" alt="" width="34" height="34">
+                  </div>
+                  <div>
+                    <strong>Ginevra</strong>
+                    <span>1.850 pt • 1° in sala</span>
+                  </div>
+                </div>
+                <div class="phone-result-banner">
+                  <strong>✓ GIUSTO!</strong>
+                  <span>+825 punti</span>
+                </div>
+                <div class="phone-grid">
+                  <span class="phone-key key-a">A</span>
+                  <span class="phone-key key-b">B</span>
+                  <span class="phone-key key-c">C ✓</span>
+                  <span class="phone-key key-d">D</span>
+                </div>
+              </div>
+            </article>
           </div>
         </div>
       </div>
-    </section>
 
-    <!-- ═══ BAND 2: PAPER WHITE — COME FUNZIONA + QR + 3 SUPERFICI ════════ -->
-    <section class="band band-white" id="come-funziona">
-      <div class="page-shell">
-        <div class="section-poster-head">
-          <svg class="ribbon ribbon-section" viewBox="0 0 900 220" fill="none" aria-hidden="true">
-            <defs>
-              <pattern id="grain-blue-2" width="14" height="14" patternUnits="userSpaceOnUse">
-                <rect width="14" height="14" fill="#4da2ff" />
-                <circle cx="4" cy="4" r="1.1" fill="#000000" fill-opacity="0.12" />
-                <circle cx="11" cy="9" r="1" fill="#ffffff" fill-opacity="0.22" />
-              </pattern>
-            </defs>
-            <path d="M 30 170 C 210 20, 460 220, 860 55" stroke="#000000" stroke-width="76" stroke-linecap="round" />
-            <path d="M 30 170 C 210 20, 460 220, 860 55" stroke="url(#grain-blue-2)" stroke-width="72" stroke-linecap="round" />
-            <path d="M 44 156 C 214 14, 460 202, 846 44" stroke="#ffffff" stroke-opacity="0.45" stroke-width="10" stroke-linecap="round" />
-          </svg>
+      <!-- Act C: Poster statement inside Sky Wash with inline QR card & stickers -->
+      <div class="poster-statement-wrap" data-reveal>
+        <div class="poster-statement">
+          <div class="poster-line">
+            <span class="display-poster">TUTTO</span>
+            <span class="inline-coin inline-coin-sun" aria-hidden="true">
+              <img src="./resources/img/avatars/mascot/head.png" alt="" width="48" height="48">
+            </span>
+            <span class="display-poster">IL QUIZ</span>
+          </div>
 
-          <div class="poster-head-row">
-            <h2 class="display-md">ACCENDI.<br>INQUADRA.<br>GIOCA.</h2>
+          <div class="poster-line">
+            <span class="inline-badge-mint" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                <path d="M5 13l4 4L19 7" stroke="#000000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <span class="display-poster">SENZA</span>
 
-            <!-- Slush-style split QR Download/Join Card adapted for Quiz-Zata! -->
+            <!-- Slush split QR Download/Join Card adapted for Quiz-Zata! -->
             <div class="qr-join-card">
               <div class="qr-panel">
-                <svg class="qr-svg" viewBox="0 0 120 120" role="img" aria-label="QR Code dimostrativo di ingresso partita">
+                <svg class="qr-svg" viewBox="0 0 120 120" role="img" aria-label="QR Code ingresso quizzata.gioca">
                   <rect width="120" height="120" fill="#ffffff"/>
-                  <rect x="8" y="8" width="32" height="32" rx="6" fill="none" stroke="#000000" stroke-width="6"/>
-                  <rect x="18" y="18" width="12" height="12" rx="2" fill="#5c4ade"/>
-                  <rect x="80" y="8" width="32" height="32" rx="6" fill="none" stroke="#000000" stroke-width="6"/>
-                  <rect x="90" y="18" width="12" height="12" rx="2" fill="#5c4ade"/>
-                  <rect x="8" y="80" width="32" height="32" rx="6" fill="none" stroke="#000000" stroke-width="6"/>
-                  <rect x="18" y="90" width="12" height="12" rx="2" fill="#5c4ade"/>
-                  <rect x="48" y="12" width="8" height="8" rx="2" fill="#000"/>
-                  <rect x="62" y="12" width="10" height="10" rx="2" fill="#000"/>
-                  <rect x="52" y="28" width="16" height="8" rx="2" fill="#000"/>
-                  <rect x="12" y="50" width="12" height="12" rx="2" fill="#000"/>
-                  <rect x="30" y="54" width="10" height="8" rx="2" fill="#000"/>
+                  <rect x="8" y="8" width="30" height="30" rx="6" fill="none" stroke="#000" stroke-width="5"/>
+                  <rect x="17" y="17" width="12" height="12" rx="2" fill="#5c4ade"/>
+                  <rect x="82" y="8" width="30" height="30" rx="6" fill="none" stroke="#000" stroke-width="5"/>
+                  <rect x="91" y="17" width="12" height="12" rx="2" fill="#5c4ade"/>
+                  <rect x="8" y="82" width="30" height="30" rx="6" fill="none" stroke="#000" stroke-width="5"/>
+                  <rect x="17" y="91" width="12" height="12" rx="2" fill="#5c4ade"/>
+                  <rect x="46" y="12" width="8" height="8" rx="2" fill="#000"/>
+                  <rect x="60" y="12" width="12" height="10" rx="2" fill="#000"/>
+                  <rect x="50" y="28" width="18" height="8" rx="2" fill="#000"/>
+                  <rect x="12" y="48" width="12" height="12" rx="2" fill="#000"/>
+                  <rect x="30" y="52" width="10" height="8" rx="2" fill="#000"/>
                   <rect x="46" y="46" width="28" height="28" rx="6" fill="#ffd731" stroke="#000" stroke-width="2"/>
                   <text x="60" y="65" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="13" fill="#000">QZ</text>
-                  <rect x="82" y="48" width="12" height="10" rx="2" fill="#000"/>
-                  <rect x="100" y="52" width="12" height="16" rx="2" fill="#000"/>
-                  <rect x="50" y="82" width="12" height="12" rx="2" fill="#000"/>
-                  <rect x="70" y="84" width="14" height="10" rx="2" fill="#000"/>
-                  <rect x="92" y="80" width="20" height="12" rx="2" fill="#000"/>
+                  <rect x="84" y="48" width="10" height="12" rx="2" fill="#000"/>
+                  <rect x="100" y="50" width="12" height="16" rx="2" fill="#000"/>
+                  <rect x="50" y="84" width="12" height="12" rx="2" fill="#000"/>
+                  <rect x="68" y="86" width="14" height="10" rx="2" fill="#000"/>
+                  <rect x="92" y="82" width="20" height="12" rx="2" fill="#000"/>
                   <rect x="52" y="102" width="24" height="10" rx="2" fill="#000"/>
                   <rect x="86" y="100" width="24" height="12" rx="2" fill="#000"/>
                 </svg>
-                <span class="qr-caption">quizzata.gioca</span>
               </div>
               <div class="qr-label-panel">
-                <span class="qr-kicker">WI-FI: QUIZZATA</span>
-                <strong>INQUADRA<br>E GIOCA</strong>
-                <span class="qr-sub">Nessuna app sullo store. Apri il browser e sei in lobby.</span>
+                <span>INQUADRA &amp; GIOCA</span>
+                <small>quizzata.gioca</small>
               </div>
             </div>
           </div>
 
-          <p class="section-lead">
-            Dimentica cavi LAN, router esterni o account per il pubblico. Ogni serata nasce da un solo
-            scatolino collegato al televisore e vive su tre schermi perfettamente sincronizzati.
-          </p>
-        </div>
-
-        <!-- 4 compact steps -->
-        <ol class="flow-strip">
-          <li class="flow-step">
-            <span class="flow-num">01</span>
-            <h3>Attacchi corrente e HDMI</h3>
-            <p>Il Raspberry Pi crea l'Access Point Wi-Fi isolato <code>QuizZata</code> e apre subito la sala sul proiettore.</p>
-          </li>
-          <li class="flow-step">
-            <span class="flow-num">02</span>
-            <h3>Il pubblico scansiona il QR</h3>
-            <p>Due codici sullo schermo: prima ti colleghi al Wi-Fi, poi apri <code>quizzata.gioca</code> (o <code>192.168.4.1</code>).</p>
-          </li>
-          <li class="flow-step">
-            <span class="flow-num">03</span>
-            <h3>Personaggio &amp; sfida live</h3>
-            <p>Ogni giocatore sceglie il suo avatar e risponde dal telefono: più rispondi veloce, più punti guadagni.</p>
-          </li>
-          <li class="flow-step">
-            <span class="flow-num">04</span>
-            <h3>Minigiochi e Podio 3D</h3>
-            <p>Tra le domande partono i minigiochi a sorpresa e a fine serata il podio 3D proclama i vincitori.</p>
-          </li>
-        </ol>
-
-        <!-- 3 surfaces showcase -->
-        <div class="surfaces-wrap" id="superfici">
-          <div class="surfaces-header">
-            <h3 class="heading-lg">Tre superfici, zero spoiler.</h3>
-            <p>Ognuno guarda esattamente ciò che serve al proprio ruolo: regia privata, spettacolo pubblico, telecomando tascabile.</p>
+          <div class="poster-line">
+            <span class="display-poster">INTERNET IN SALA</span>
+            <span class="inline-sticker-violet" aria-hidden="true">
+              <img src="./resources/img/morra-cinese/forbice.svg" alt="" width="34" height="34">
+            </span>
           </div>
+        </div>
+      </div>
+    </section>
 
-          <div class="surface-grid">
-            <article class="surface-card surface-lavender">
-              <div class="surface-top">
-                <span class="pill-tag">SCHERMO PROIETTATO</span>
-                <span class="pill-route">/sala</span>
+    <!-- ═══ BAND 2: PAPER WHITE — ALTERNATING FEATURE ROWS + 4-CARD DECK ════ -->
+    <section class="band band-white" id="come-funziona">
+      <div class="page-shell">
+        <p class="band-intro-subhead" data-reveal>La tua serata dal vivo, zero complicazioni.</p>
+
+        <div class="split-feature-list">
+          <!-- Row 1: Mint visual square + Display headline -->
+          <article class="split-row" data-reveal>
+            <div class="visual-square visual-mint">
+              <div class="coin-collage" aria-hidden="true">
+                <div class="collage-coin coin-1"><img src="./resources/img/morra-cinese/sasso.svg" alt="" width="44" height="44"></div>
+                <div class="collage-coin coin-2"><img src="./resources/img/cup-game/cup.svg" alt="" width="44" height="44"></div>
+                <div class="collage-coin coin-3"><img src="./resources/img/coppia-scoppiata/figure/gatto.svg" alt="" width="44" height="44"></div>
+                <div class="collage-coin coin-4"><img src="./resources/img/morra-cinese/carta.svg" alt="" width="44" height="44"></div>
+                <div class="collage-coin coin-5"><img src="./resources/img/coppia-scoppiata/figure/chitarra.svg" alt="" width="44" height="44"></div>
+                <div class="collage-coin coin-6"><img src="./resources/img/cup-game/ball.svg" alt="" width="32" height="32"></div>
               </div>
-              <h4>Vista Sala (HDMI Kiosk)</h4>
+              <span class="visual-corner-tag">3 MINIGIOCHI INCLUSI</span>
+            </div>
+
+            <div class="split-copy">
+              <h2 class="display-slanted">ESPLORA I<br>MINIGIOCHI LIVE</h2>
               <p>
-                Sola lettura, zero comandi a vista. Mostra QR d'ingresso, conto alla rovescia, domande
-                con immagini a indizi, colonna sonora che accelera negli ultimi 10 secondi e premiazione 3D.
+                Oltre alle domande a risposta multipla, il sipario 3D lancia Morra Cinese, Tre Bicchieri
+                e Coppia Scoppiata: perfetti per ribaltare la classifica e far interagire tutta la stanza.
               </p>
-              <div class="asset-slot" data-placeholder="screenshot-sala">
-                <img src="./resources/img/avatars/mascot/head.png" alt="Mascotte della vista sala" width="44" height="44">
-                <span>Placeholder screenshot Sala (o clip da <code>brag.mp4</code>)</span>
-              </div>
-            </article>
+              <a class="btn-filled" href="#minigiochi">SCOPRI I GIOCHI ↗</a>
+            </div>
+          </article>
 
-            <article class="surface-card surface-sky">
-              <div class="surface-top">
-                <span class="pill-tag">SMARTPHONE PUBBLICO</span>
-                <span class="pill-route">/</span>
-              </div>
-              <h4>Client Player Mobile</h4>
-              <p>
-                Interfaccia leggera pensata per funzionare anche con 30+ telefoni insieme sul Wi-Fi del Pi.
-                Salva un token locale: se blocchi lo schermo o ricarichi, rientri con i tuoi punti.
-              </p>
-
-              <!-- Interactive Avatar Picker using real repo PNG layers -->
-              <div class="mini-avatar-lab" data-avatar-lab>
-                <div class="avatar-frame">
-                  <img
-                    class="avatar-layer"
-                    src="./resources/img/avatars/body/sunny_yellow-sport.png"
-                    alt="Personaggio Quiz-Zata!"
-                    data-avatar-body
-                  >
-                  <img
-                    class="avatar-layer"
-                    src="./resources/img/avatars/expr/happy.png"
-                    alt=""
-                    aria-hidden="true"
-                    data-avatar-expr
-                  >
+          <!-- Row 2: Lavender visual square (cursor + control UI) + Display headline -->
+          <article class="split-row" data-reveal>
+            <div class="visual-square visual-lavender">
+              <div class="host-stack-mock">
+                <div class="stack-pill">1 · Scegli quiz</div>
+                <div class="stack-pill">2 · Inquadra QR in lobby</div>
+                <div class="stack-pill stack-pill-sun">
+                  <strong>AVVIA PARTITA</strong>
+                  <svg class="cursor-svg" width="32" height="32" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M5 3l14 9-6 2-2 6L5 3z" fill="#ffffff" stroke="#000000" stroke-width="1.8" stroke-linejoin="round"/>
+                  </svg>
                 </div>
-                <div class="avatar-lab-meta">
+              </div>
+              <span class="visual-corner-tag">REGIA HOST /admin-console</span>
+            </div>
+
+            <div class="split-copy">
+              <h2 class="display-slanted">REGIA SEMPLICE<br>E DIRETTA</h2>
+              <p>
+                Chi conduce gestisce tutto da tablet o smartphone privato: avvia i quiz precaricati o
+                creati in editor, mette in pausa, salta un round e inserisce minigiochi al volo.
+              </p>
+              <a class="btn-filled" href="#superfici">VEDI LE 3 SUPERFICI ↗</a>
+            </div>
+          </article>
+
+          <!-- Row 3: Electric Blue visual square framing interactive smartphone avatar lab -->
+          <article class="split-row" data-reveal>
+            <div class="visual-square visual-blue">
+              <div class="phone-mockup-square">
+                <div class="phone-topbar">
+                  <span>9:41</span>
+                  <span>quizzata.gioca</span>
+                </div>
+                <div class="avatar-customizer" data-avatar-lab>
+                  <span class="customizer-kicker">SCEGLI PERSONAGGIO</span>
+                  <div class="avatar-preview-box">
+                    <img
+                      class="avatar-layer"
+                      src="./resources/img/avatars/body/sunny_yellow-sport.png"
+                      alt="Personaggio Quiz-Zata!"
+                      data-avatar-body
+                    >
+                    <img
+                      class="avatar-layer"
+                      src="./resources/img/avatars/expr/happy.png"
+                      alt=""
+                      aria-hidden="true"
+                      data-avatar-expr
+                    >
+                  </div>
                   <span class="avatar-name" data-avatar-label>Giallo • Felice • Sportivo</span>
                   <button class="btn-filled btn-sm" type="button" data-avatar-next>
-                    Mescola personaggio
+                    CAMBIA PERSONAGGIO ↻
                   </button>
                 </div>
               </div>
-            </article>
+            </div>
 
-            <article class="surface-card surface-white">
-              <div class="surface-top">
-                <span class="pill-tag">REGIA PRIVATA HOST</span>
-                <span class="pill-route">/admin-console</span>
-              </div>
-              <h4>Pannello Host</h4>
+            <div class="split-copy">
+              <h2 class="display-slanted">TELEFONO PRONTO,<br>ZERO ATTRITI</h2>
               <p>
-                Tablet o smartphone dell'organizzatore protetto da login JWT. Gestisce i quiz pronti e quelli
-                personalizzati, mette in pausa il timer, lancia minigiochi al volo e controlla ogni fase.
+                Nessun download dagli store e nessun account richiesto al pubblico: si entra via QR code,
+                si sceglie tra 480 combinazioni avatar e se lo schermo va in standby si rientra col punteggio salvo.
               </p>
-              <div class="asset-slot" data-placeholder="screenshot-host">
-                <span class="slot-dot" aria-hidden="true"></span>
-                <span>Placeholder screenshot Pannello Host (tablet/mobile)</span>
+              <a class="btn-filled" href="#licenze">SCOPRI IL KIT ↗</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Sub-section: 4 colorful Slush feature cards deck -->
+        <div class="deck-block" id="minigiochi">
+          <div class="deck-head" data-reveal>
+            <h2 class="deck-title">Quiz, minigiochi e podio 3D — zero internet nel locale</h2>
+            <div class="hero-cta-row">
+              <button class="btn-ghost" type="button" data-open-trailer>GUARDA IL TRAILER</button>
+              <a class="btn-ghost" href="#licenze">VEDI I PACCHETTI</a>
+            </div>
+          </div>
+
+          <div class="deck-viewport" data-deck>
+            <div class="deck-track" data-deck-track>
+              <article class="deck-card deck-lavender">
+                <div class="deck-sticker deck-sticker-tr">
+                  <img src="./resources/img/avatars/mascot/head.png" alt="" width="34" height="34">
+                </div>
+                <h3>TRE<br>BICCHIERI<br>IN 3D</h3>
+                <p>Cinque round sempre più veloci in sala prima di aprire i bottoni sul telefono.</p>
+                <div class="deck-art">
+                  <img src="./resources/img/cup-game/cup.svg" alt="Bicchiere" width="44" height="44">
+                  <img src="./resources/img/cup-game/ball.svg" alt="Pallina" width="32" height="32">
+                </div>
+              </article>
+
+              <article class="deck-card deck-ember">
+                <div class="deck-sticker deck-sticker-tr deck-sticker-mint">✓</div>
+                <h3>COPPIA<br>SCOPPIATA<br>COOP</h3>
+                <p>Carte segrete sul telefono: cerca in sala chi ha la tua figura e tocca il suo colore.</p>
+                <div class="deck-art">
+                  <img src="./resources/img/coppia-scoppiata/figure/gatto.svg" alt="Gatto" width="40" height="40">
+                  <img src="./resources/img/coppia-scoppiata/figure/chitarra.svg" alt="Chitarra" width="40" height="40">
+                  <img src="./resources/img/coppia-scoppiata/figure/elefante.svg" alt="Elefante" width="40" height="40">
+                </div>
+              </article>
+
+              <article class="deck-card deck-sunburst">
+                <div class="deck-sticker deck-sticker-br deck-sticker-violet">500 PT</div>
+                <h3>MORRA<br>CINESE<br>CON RUOTA</h3>
+                <p>Sasso, carta o forbice contro il computer con suspense proiettata sul maxi schermo.</p>
+                <div class="deck-art">
+                  <img src="./resources/img/morra-cinese/sasso.svg" alt="Sasso" width="40" height="40">
+                  <img src="./resources/img/morra-cinese/carta.svg" alt="Carta" width="40" height="40">
+                  <img src="./resources/img/morra-cinese/forbice.svg" alt="Forbice" width="40" height="40">
+                </div>
+              </article>
+
+              <article class="deck-card deck-blue">
+                <div class="deck-sticker deck-sticker-tr deck-sticker-ember">⚡</div>
+                <h3>QUIZ PRONTI<br>E FOTO<br>A INDIZI</h3>
+                <p>Giro del mondo, Scienza estrema, Tech &amp; Game pronti all'uso più editor personalizzato.</p>
+                <div class="deck-art-labels">
+                  <span>🌍 Mondo</span>
+                  <span>🚀 Scienza</span>
+                  <span>🎮 Tech</span>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="deck-controls">
+            <button class="plus-menu-btn" type="button" aria-label="Card precedente" data-deck-prev>←</button>
+            <div class="deck-dots" data-deck-dots aria-label="Selettore schede">
+              <button type="button" class="deck-dot is-active" aria-label="Scheda 1" data-dot="0"></button>
+              <button type="button" class="deck-dot" aria-label="Scheda 2" data-dot="1"></button>
+              <button type="button" class="deck-dot" aria-label="Scheda 3" data-dot="2"></button>
+              <button type="button" class="deck-dot" aria-label="Scheda 4" data-dot="3"></button>
+            </div>
+            <button class="plus-menu-btn" type="button" aria-label="Card successiva" data-deck-next>→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ BAND 3: DUAL COUNTER-SCROLLING COLOR BLOCK MARQUEE ═════════════ -->
+    <section class="mega-marquee-band" aria-label="Quiz-Zata! in sala">
+      <!-- Floating stickers over the marquee seam like in the Slush video -->
+      <div class="marquee-seam-stickers" aria-hidden="true">
+        <div class="sticker-float seam-rocket">⚡ LIVE</div>
+        <div class="sticker-float seam-coin">✓</div>
+        <div class="sticker-float seam-wallet">
+          <img src="./resources/img/avatars/mascot/head.png" alt="" width="34" height="34">
+        </div>
+      </div>
+
+      <div class="mega-row mega-row-left">
+        <div class="mega-track">
+          <span class="mega-tile mega-ember">QUIZ-ZATA!</span>
+          <span class="mega-tile mega-blue">QUIZ-ZATA!</span>
+          <span class="mega-tile mega-white">QUIZ-ZATA!</span>
+          <span class="mega-tile mega-sunburst">QUIZ-ZATA!</span>
+          <span class="mega-tile mega-ember" aria-hidden="true">QUIZ-ZATA!</span>
+          <span class="mega-tile mega-blue" aria-hidden="true">QUIZ-ZATA!</span>
+          <span class="mega-tile mega-white" aria-hidden="true">QUIZ-ZATA!</span>
+          <span class="mega-tile mega-sunburst" aria-hidden="true">QUIZ-ZATA!</span>
+        </div>
+      </div>
+
+      <div class="mega-row mega-row-right">
+        <div class="mega-track">
+          <span class="mega-tile mega-sunburst">GIOCA IN SALA</span>
+          <span class="mega-tile mega-mint">GIOCA IN SALA</span>
+          <span class="mega-tile mega-lavender">GIOCA IN SALA</span>
+          <span class="mega-tile mega-blue">GIOCA IN SALA</span>
+          <span class="mega-tile mega-sunburst" aria-hidden="true">GIOCA IN SALA</span>
+          <span class="mega-tile mega-mint" aria-hidden="true">GIOCA IN SALA</span>
+          <span class="mega-tile mega-lavender" aria-hidden="true">GIOCA IN SALA</span>
+          <span class="mega-tile mega-blue" aria-hidden="true">GIOCA IN SALA</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ BAND 4: PAPER WHITE — INTERACTIVE 3-SURFACE TABS ═══════════════ -->
+    <section class="band band-white" id="superfici">
+      <div class="page-shell">
+        <div class="tabs-header" data-reveal>
+          <h2 class="deck-title">Tre superfici pensate per l'evento dal vivo</h2>
+
+          <div class="segmented-tabs" role="tablist" aria-label="Seleziona superficie">
+            <button class="seg-tab is-active" type="button" role="tab" aria-selected="true" data-tab="sala">VISTA SALA</button>
+            <button class="seg-tab" type="button" role="tab" aria-selected="false" data-tab="player">PLAYER</button>
+            <button class="seg-tab" type="button" role="tab" aria-selected="false" data-tab="host">HOST</button>
+          </div>
+        </div>
+
+        <!-- Tab panels -->
+        <div class="tab-panels" data-reveal>
+          <!-- Panel 1: Vista Sala (yellow framed browser/kiosk window with real video!) -->
+          <div class="tab-panel is-active" role="tabpanel" data-panel="sala">
+            <div class="tab-visual-frame frame-sunburst">
+              <div class="browser-window">
+                <div class="browser-bar">
+                  <span class="dot dot-red"></span>
+                  <span class="dot dot-yellow"></span>
+                  <span class="dot dot-green"></span>
+                  <span class="browser-url">http://quizzata.gioca/sala</span>
+                </div>
+                <video class="tab-video" controls preload="metadata" poster="./resources/img/Logo.svg">
+                  <source src="./brag-output/brag.mp4" type="video/mp4">
+                </video>
               </div>
-            </article>
+            </div>
+
+            <div class="tab-copy">
+              <h3 class="display-slanted">VISTA SALA</h3>
+              <p>
+                Il Raspberry Pi apre la sala in kiosk mode sul proiettore o TV via HDMI: QR d'ingresso,
+                domande con immagini a indizi, colonna sonora che accelera negli ultimi 10 secondi e
+                premiazione finale 3D con Three.js.
+              </p>
+              <a class="btn-filled" href="#licenze">PORTALA NEL TUO LOCALE ↗</a>
+            </div>
+          </div>
+
+          <!-- Panel 2: Client Player -->
+          <div class="tab-panel" role="tabpanel" data-panel="player" hidden>
+            <div class="tab-visual-frame frame-sky">
+              <div class="browser-window">
+                <div class="browser-bar">
+                  <span class="dot dot-red"></span>
+                  <span class="dot dot-yellow"></span>
+                  <span class="dot dot-green"></span>
+                  <span class="browser-url">http://quizzata.gioca/</span>
+                </div>
+                <div class="window-content-mock">
+                  <div class="mock-player-badge">
+                    <img src="./resources/img/avatars/body/electric_teal-classic.png" alt="Avatar giocatore" width="76" height="76">
+                    <div>
+                      <strong>Zero installazione su iOS e Android</strong>
+                      <p>Inquadri il QR, scegli il tuo personaggio e rispondi in tempo reale.</p>
+                    </div>
+                  </div>
+                  <div class="window-slot-note" data-placeholder="screenshot-player">
+                    Placeholder pronto per screenshot reale dello smartphone in partita
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="tab-copy">
+              <h3 class="display-slanted">CLIENT PLAYER</h3>
+              <p>
+                Ottimizzato per funzionare con decine di smartphone collegati allo stesso Wi-Fi locale:
+                niente bundler pesanti, riallineamento automatico sugli orologi (<code>ServerClock</code>)
+                e rientro immediato in partita senza perdere il punteggio.
+              </p>
+              <a class="btn-filled" href="#faq">DOMANDE FREQUENTI ↗</a>
+            </div>
+          </div>
+
+          <!-- Panel 3: Pannello Host -->
+          <div class="tab-panel" role="tabpanel" data-panel="host" hidden>
+            <div class="tab-visual-frame frame-lavender">
+              <div class="browser-window">
+                <div class="browser-bar">
+                  <span class="dot dot-red"></span>
+                  <span class="dot dot-yellow"></span>
+                  <span class="dot dot-green"></span>
+                  <span class="browser-url">http://quizzata.gioca/admin-console</span>
+                </div>
+                <div class="window-content-mock">
+                  <div class="host-phases-mock">
+                    <span class="phase-chip">LOBBY</span>
+                    <span class="phase-chip">QUESTION</span>
+                    <span class="phase-chip">RESULTS</span>
+                    <span class="phase-chip phase-chip-dark">FINAL PODIUM</span>
+                  </div>
+                  <p>Dashboard protetta da JWT per creare quiz, gestire la pausa, saltare un round o lanciare minigiochi a sorpresa.</p>
+                  <div class="window-slot-note" data-placeholder="screenshot-host">
+                    Placeholder pronto per screenshot reale del pannello di regia tablet
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="tab-copy">
+              <h3 class="display-slanted">PANNELLO HOST</h3>
+              <p>
+                Progettato per essere controllato con una mano sotto pressione dal vivo: i comandi cambiano
+                a seconda della fase della partita, così il presentatore non può mai sbagliare tasto.
+              </p>
+              <a class="btn-filled" href="#licenze">SCOPRI LE LICENZE ↗</a>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ═══ BAND 3: CONCRETE GRAY — MINIGIOCHI & QUIZ ═════════════════════ -->
-    <section class="band band-gray" id="minigiochi">
+    <!-- ═══ BAND 5: CONCRETE GRAY — TARGET, LICENZE & FAQ ══════════════════ -->
+    <section class="band band-gray" id="licenze">
       <div class="page-shell">
-        <div class="gray-poster-stage">
-          <svg class="ribbon ribbon-gray-top" viewBox="0 0 1200 260" fill="none" aria-hidden="true">
-            <defs>
-              <pattern id="grain-blue-3" width="14" height="14" patternUnits="userSpaceOnUse">
-                <rect width="14" height="14" fill="#4da2ff" />
-                <circle cx="4" cy="4" r="1.1" fill="#000000" fill-opacity="0.12" />
-                <circle cx="11" cy="9" r="1" fill="#ffffff" fill-opacity="0.22" />
-              </pattern>
-            </defs>
-            <path d="M -40 190 C 260 15, 620 260, 1240 48" stroke="#000000" stroke-width="86" stroke-linecap="round" />
-            <path d="M -40 190 C 260 15, 620 260, 1240 48" stroke="url(#grain-blue-3)" stroke-width="82" stroke-linecap="round" />
-            <path d="M -25 174 C 264 6, 622 242, 1225 36" stroke="#ffffff" stroke-opacity="0.45" stroke-width="12" stroke-linecap="round" />
-          </svg>
-
-          <div class="gray-headline-wrap">
-            <div class="sticker sticker-mint sticker-overlap-left" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-                <path d="M5 13l4 4L19 7" stroke="#000000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-              <span>SIPARIO 3D</span>
-            </div>
-
-            <h2 class="display-lg">NON SOLO<br>DOMANDE</h2>
-
-            <div class="sticker sticker-violet sticker-overlap-right" aria-hidden="true">
-              <span>AD ALTA TENSIONE</span>
-            </div>
-          </div>
-
+        <div class="gray-head" data-reveal>
+          <h2 class="display-slanted display-gray">FATTO PER<br>SERATE VERE</h2>
           <p class="section-lead">
-            Tra un round e l'altro puoi pianificare o inserire al volo dei minigiochi: tengono alta
-            l'energia in sala e danno a chiunque l'occasione di rimontare in classifica.
+            Scegli il box plug-and-play con licenza annuale offline o la configurazione su misura per
+            pub, eventi privati, scuole e fiere.
           </p>
         </div>
 
-        <div class="minigame-collage">
-          <article class="mg-card mg-card-white">
-            <div class="mg-badge-row">
-              <span class="pill-tag">1 CONTRO TUTTI</span>
-              <div class="mg-coin sticker-sunburst" aria-hidden="true">500 PT</div>
-            </div>
-            <div class="mg-art-row">
-              <img src="./resources/img/morra-cinese/sasso.svg" alt="Sasso" width="54" height="54">
-              <img src="./resources/img/morra-cinese/carta.svg" alt="Carta" width="54" height="54">
-              <img src="./resources/img/morra-cinese/forbice.svg" alt="Forbice" width="54" height="54">
-            </div>
-            <h3>Morra Cinese</h3>
-            <p>
-              Scegli la tua mossa sullo smartphone in 8 secondi, poi tutta la sala trattiene il fiato
-              guardando girare la ruota del computer sul proiettore.
-            </p>
-          </article>
-
-          <article class="mg-card mg-card-lavender">
-            <div class="mg-badge-row">
-              <span class="pill-tag">5 ROUND VELOCI</span>
-              <div class="mg-coin sticker-sunburst" aria-hidden="true">3D</div>
-            </div>
-            <div class="mg-art-row">
-              <img src="./resources/img/cup-game/cup.svg" alt="Bicchiere" width="54" height="54">
-              <img src="./resources/img/cup-game/ball.svg" alt="Pallina" width="40" height="40">
-              <img src="./resources/img/cup-game/cup.svg" alt="Bicchiere" width="54" height="54">
-            </div>
-            <h3>Tre Bicchieri</h3>
-            <p>
-              Prima si guarda lo schermo della sala mescolare i bicchieri sempre più velocemente; solo alla
-              fine si aprono i bottoni sul telefono per indovinare dov'è la pallina.
-            </p>
-          </article>
-
-          <article class="mg-card mg-card-white">
-            <div class="mg-badge-row">
-              <span class="pill-tag">COOPERATIVO LIVE</span>
-              <div class="mg-coin sticker-sunburst" aria-hidden="true">TEAM</div>
-            </div>
-            <div class="mg-art-row">
-              <img src="./resources/img/coppia-scoppiata/figure/gatto.svg" alt="Carta gatto" width="50" height="50">
-              <img src="./resources/img/coppia-scoppiata/figure/chitarra.svg" alt="Carta chitarra" width="50" height="50">
-              <img src="./resources/img/coppia-scoppiata/figure/elefante.svg" alt="Carta elefante" width="50" height="50">
-            </div>
-            <h3>Coppia Scoppiata</h3>
-            <p>
-              Ogni giocatore riceve una carta segreta con figura e colore: devi guardarti intorno nella
-              stanza, trovare chi ha la tua stessa figura e toccare il suo colore.
-            </p>
-          </article>
-        </div>
-
-        <div class="quizzes-banner">
-          <div class="quizzes-info">
-            <span class="pill-tag">LIBRERIA INCLUSA + EDITOR</span>
-            <h3>Quiz pronti all'uso e immagini svelate a indizi</h3>
-            <p>
-              Il sistema parte già con quiz pronti per ogni pubblico — <strong>Giro del mondo</strong>,
-              <strong>Scienza estrema</strong>, <strong>Tecnologia e videogiochi</strong> — completi di
-              domande visuali che si schiariscono man mano, più editor integrato per creare i tuoi quiz.
-            </p>
-          </div>
-          <div class="quizzes-stickers" aria-hidden="true">
-            <span class="sticker sticker-ember">🌍 GIRO DEL MONDO</span>
-            <span class="sticker sticker-mint">🚀 SCIENZA ESTREMA</span>
-            <span class="sticker sticker-violet">🎮 TECH &amp; GAME</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══ BAND 4: SKY WASH — PER CHI È & COSA VENDIAMO (LICENZE) ════════ -->
-    <section class="band band-sky" id="licenze">
-      <div class="page-shell">
-        <div class="section-poster-head">
-          <h2 class="display-md">FATTO PER<br>SERATE VERE</h2>
-          <p class="section-lead">
-            Che tu gestisca un pub, organizzi feste o animi eventi scolastici e aziendali, compri un kit
-            pronto da collegare alla TV e una licenza chiara, offline e senza sorprese.
-          </p>
-        </div>
-
-        <div class="audience-strip">
-          <div class="audience-pill">🍺 Pub &amp; Birrerie — serate quiz settimanali</div>
-          <div class="audience-pill">🎉 Feste &amp; Animazione — zero installazioni per gli ospiti</div>
-          <div class="audience-pill">🏫 Scuole &amp; Campus — aule senza Wi-Fi aperto</div>
-          <div class="audience-pill">🎪 Fiere &amp; Team Building — fino a 500 partecipanti</div>
+        <div class="audience-strip" data-reveal>
+          <span class="pill-link">🍺 PUB &amp; BIRRERIE</span>
+          <span class="pill-link">🎉 FESTE &amp; ANIMATORI</span>
+          <span class="pill-link">🏫 SCUOLE &amp; CAMPUS</span>
+          <span class="pill-link">🎪 FIERE &amp; TEAM BUILDING</span>
         </div>
 
         <div class="pricing-grid">
-          <article class="plan-card plan-mist">
-            <span class="pill-tag">PROVA IMMEDIATA</span>
+          <article class="plan-card plan-white" data-reveal>
+            <span class="sticker-tag">TEST IMMEDIATO</span>
             <h3>Modalità Demo</h3>
             <p class="plan-price">Inclusa <small>/ senza licenza</small></p>
-            <p>Ideale per provare l'hardware, preparare i quiz nell'editor e testare la sala prima dell'evento.</p>
+            <p>Provi subito hardware, editor quiz e vista sala prima di attivare la licenza del locale.</p>
             <ul class="plan-list">
               <li>Fino a <strong>3 giocatori</strong> simultanei</li>
               <li>Tutti i minigiochi inclusi</li>
               <li>Quiz precaricati + editor locale</li>
             </ul>
-            <a class="btn-ghost" href="#faq">Scopri come funziona</a>
+            <a class="btn-ghost" href="#faq">COME FUNZIONA</a>
           </article>
 
-          <article class="plan-card plan-lavender plan-featured">
-            <div class="plan-head-row">
-              <span class="pill-tag">OFFERTA PRINCIPALE</span>
-              <span class="sticker sticker-mint">PIÙ SCELTO</span>
+          <article class="plan-card plan-lavender" data-reveal>
+            <div class="plan-top">
+              <span class="sticker-tag">OFFERTA PRINCIPALE</span>
+              <span class="pill-mint">PIÙ SCELTO</span>
             </div>
             <h3>Kit Locale &amp; Pub</h3>
-            <p class="plan-price" data-placeholder="prezzo-da-definire">Prezzo su richiesta <small>/ licenza annuale</small></p>
-            <p>
-              Box Raspberry Pi preconfigurato plug-and-play con licenza annuale vincolata al seriale
-              hardware e attivazione istantanea via link WhatsApp.
-            </p>
+            <p class="plan-price" data-placeholder="prezzo-da-definire">Prezzo su richiesta <small>/ anno</small></p>
+            <p>Box Raspberry Pi pronto all'uso con licenza annuale offline vincolata al seriale hardware.</p>
             <ul class="plan-list">
-              <li>Capienza configurabile (es. <strong>20 / 50 / 100+ giocatori</strong>)</li>
-              <li>Pacchetto minigiochi completo (Morra, Tre Bicchieri, Coppia Scoppiata)</li>
+              <li>Capienza su misura (es. <strong>20 / 50 / 100+ giocatori</strong>)</li>
+              <li>Attivazione in 1 tap da link WhatsApp (<code>QZ1.…</code>)</li>
               <li><strong>14 giorni di grace period</strong> dopo la scadenza</li>
-              <li>Zero connessione internet richiesta sul box</li>
+              <li>Zero internet e zero server cloud da pagare</li>
             </ul>
             <a
               class="btn-filled"
@@ -546,21 +655,18 @@
               target="_blank"
               rel="noopener noreferrer"
               data-placeholder="cta-contatto"
-            >Richiedi info o preventivo</a>
+            >RICHIEDI PREVENTIVO ↗</a>
           </article>
 
-          <article class="plan-card plan-violet">
-            <span class="pill-tag pill-tag-dark">GRANDI SALE &amp; FORMAT</span>
+          <article class="plan-card plan-violet" data-reveal>
+            <span class="sticker-tag sticker-tag-dark">GRANDI SALE &amp; FORMAT</span>
             <h3>Eventi &amp; Su Misura</h3>
             <p class="plan-price" data-placeholder="prezzo-eventi">Preventivo dedicato</p>
-            <p>
-              Per agenzie di animazione, fiere e multi-locale: limiti fino a 500 giocatori, minigiochi
-              selezionabili e pacchetti quiz personalizzati.
-            </p>
+            <p>Per agenzie, format itineranti e fiere con centinaia di partecipanti contemporanei.</p>
             <ul class="plan-list">
               <li>Fino a <strong>500 giocatori</strong> per partita</li>
-              <li>Rinnovo multi-anno senza perdita di giorni</li>
-              <li>Supporto setup personalizzato SSID e dominio</li>
+              <li>Pacchetti minigiochi e quiz personalizzabili</li>
+              <li>Rinnovi anticipati senza perdere giorni</li>
             </ul>
             <a
               class="btn-ghost"
@@ -568,136 +674,75 @@
               target="_blank"
               rel="noopener noreferrer"
               data-placeholder="cta-contatto-eventi"
-            >Contattaci per l'evento</a>
+            >CONTATTACI PER L'EVENTO ↗</a>
           </article>
         </div>
 
-        <!-- Hardware & Security trust block -->
-        <div class="tech-collage">
-          <div class="tech-tile">
-            <span class="pill-tag">100% OFFLINE</span>
-            <h4>Access Point + DNS locale</h4>
-            <p>Configurato con <code>hostapd</code> e <code>dnsmasq</code> su Raspberry Pi OS: <code>quizzata.gioca</code> con fallback <code>192.168.4.1</code>.</p>
+        <!-- FAQ inside Paper White rounded sub-panel -->
+        <div class="faq-panel" id="faq" data-reveal>
+          <div class="faq-head">
+            <h2 class="display-slanted">DOMANDE<br>FREQUENTI</h2>
+            <p>Architettura offline basata su Node.js v24+ (<code>node:sqlite</code>), <code>hostapd</code> + <code>dnsmasq</code>, firma Ed25519 e sincronia orologi dai telefoni.</p>
           </div>
-          <div class="tech-tile">
-            <span class="pill-tag">TEMPI CERTI</span>
-            <h4>Sincronia orologi telefoni</h4>
-            <p>Il server misura lo scarto col singolo telefono (<code>ServerClock</code>) e usa il quorum dei telefoni per validare la data senza internet.</p>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>Serve connessione internet nel locale durante la serata?</summary>
+              <p>No. Il box Raspberry Pi genera la propria rete Wi-Fi isolata e ospita tutto in locale: quiz, audio, immagini, modelli 3D e WebSocket.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Come si attiva o rinnova la licenza senza internet?</summary>
+              <p>Ricevi un link WhatsApp personale con codice firmato Ed25519 (<code>QZ1.…</code>) legato al seriale del dispositivo: basta aprirlo dal telefono collegato al Wi-Fi del box.</p>
+            </details>
+            <details class="faq-item">
+              <summary>I giocatori devono scaricare un'app?</summary>
+              <p>No, mai. Inquadrano il QR sullo schermo, aprono il browser dello smartphone e scelgono nickname e personaggio.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Posso creare quiz personalizzati oltre a quelli pronti?</summary>
+              <p>Sì, dal pannello privato dell'host puoi usare i quiz precaricati o crearne di nuovi con domande a tempo, immagini e minigiochi tra i round.</p>
+            </details>
           </div>
-          <div class="tech-tile">
-            <span class="pill-tag">FIRMA ED25519</span>
-            <h4>Licenza offline a prova di copia</h4>
-            <p>Codice <code>QZ1.…</code> legato al seriale CPU del Raspberry Pi: niente server cloud da mantenere, 100% autonoma in sala.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══ BAND 5: PAPER WHITE — FAQ & TRAILER ═══════════════════════════ -->
-    <section class="band band-white" id="faq">
-      <div class="page-shell faq-layout">
-        <div class="faq-intro">
-          <h2 class="heading-lg">Domande frequenti</h2>
-          <p>
-            Tutto quello che serve sapere prima di portare Quiz-Zata! nel tuo locale o al tuo prossimo evento.
-          </p>
-
-          <div class="trailer-box">
-            <span class="pill-tag">VIDEO DAL VIVO</span>
-            <h3>Guarda una partita vera in 24 secondi</h3>
-            <p>Registrazione reale dell'interfaccia sala e smartphone durante una partita completa.</p>
-            <video
-              class="trailer-video"
-              controls
-              preload="metadata"
-              poster="./resources/img/Logo.svg"
-            >
-              <source src="./brag-output/brag.mp4" type="video/mp4">
-              Il tuo browser non supporta la riproduzione video HTML5.
-            </video>
-          </div>
-        </div>
-
-        <div class="faq-list">
-          <details class="faq-item" open>
-            <summary>Serve internet nel locale per far funzionare Quiz-Zata!?</summary>
-            <p>
-              No. Il Raspberry Pi crea una rete Wi-Fi dedicata alla sala e ospita tutto in locale: database SQLite,
-              immagini, colonne sonore, modelli 3D e WebSocket viaggiano dentro la stanza senza usare dati mobili o internet.
-            </p>
-          </details>
-
-          <details class="faq-item">
-            <summary>I giocatori devono scaricare un'applicazione o registrarsi?</summary>
-            <p>
-              Mai. Inquadrano il QR code sullo schermo, aprono il browser già presente su iOS o Android,
-              scelgono un nickname e il proprio personaggio in pochi secondi.
-            </p>
-          </details>
-
-          <details class="faq-item">
-            <summary>Come si attiva o rinnova la licenza se il dispositivo è offline?</summary>
-            <p>
-              Alla sottoscrizione o al rinnovo ricevi un link personale su WhatsApp con il codice firmato
-              <code>QZ1.…</code>: basta aprirlo dal telefono mentre sei connesso al Wi-Fi del box per attivare
-              istantaneamente la licenza per tutto l'anno.
-            </p>
-          </details>
-
-          <details class="faq-item">
-            <summary>Posso scrivere domande mie oltre ai quiz precaricati?</summary>
-            <p>
-              Sì. Dal pannello di regia privato dell'host puoi usare i quiz di sistema pronti o creare e salvare
-              i tuoi quiz personalizzati con domande a tempo, immagini e minigiochi tra un round e l'altro.
-            </p>
-          </details>
-
-          <details class="faq-item">
-            <summary>Che cosa succede se un giocatore blocca il telefono durante la partita?</summary>
-            <p>
-              Il client mantiene un token locale di sessione: appena riapre il browser rientra nella stessa
-              partita conservando punteggio e personaggio, senza bloccare la sala.
-            </p>
-          </details>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- ═══ FOOTER (CARBON) ═════════════════════════════════════════════════ -->
+  <!-- ═══ FOOTER (ON CARBON #000000) ══════════════════════════════════════ -->
   <footer class="site-footer">
-    <div class="page-shell footer-inner">
+    <div class="footer-inner">
       <div class="footer-brand">
-        <div class="footer-mark">
-          <img src="./resources/img/LogoNoBG.png" alt="Quiz-Zata!" width="40" height="40">
+        <a class="logo-mark" href="#hero" aria-label="Torna su">
+          <svg width="26" height="26" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <text x="16" y="23" text-anchor="middle" font-family="Antonio, Impact, sans-serif" font-weight="700" font-size="22" fill="#000000">QZ</text>
+          </svg>
+        </a>
+        <div>
           <strong>QUIZ-ZATA!</strong>
+          <p>Progetto di Francesco Coppola — Bozza animata &amp; responsive su branch <code>web-page</code> (GitHub Pages).</p>
         </div>
-        <p>
-          Motore di gioco a quiz multiplayer offline su Raspberry Pi — progetto di Francesco Coppola.
-          Bozza concept su branch <code>web-page</code> pronta per asset fotografici, listino e contatti definitivi.
-        </p>
       </div>
 
       <div class="footer-links">
-        <a class="pill-link pill-link-dark" href="#hero">Inizio</a>
-        <a class="pill-link pill-link-dark" href="#superfici">Superfici</a>
-        <a class="pill-link pill-link-dark" href="#minigiochi">Minigiochi</a>
-        <a class="pill-link pill-link-dark" href="#licenze">Licenze</a>
+        <a class="pill-link pill-link-dark" href="#come-funziona">COME FUNZIONA</a>
+        <a class="pill-link pill-link-dark" href="#superfici">SUPERFICI</a>
+        <a class="pill-link pill-link-dark" href="#minigiochi">MINIGIOCHI</a>
+        <a class="pill-link pill-link-dark" href="#licenze">LICENZE</a>
         <a
           class="pill-link pill-link-dark"
           href="https://github.com/KekkoCoppola/Quiz-Arena-Codebase"
           target="_blank"
           rel="noopener noreferrer"
-        >GitHub</a>
+        >GITHUB ↗</a>
       </div>
     </div>
   </footer>
 
-  <!-- Modal for hero trailer CTA -->
+  <!-- Modal trailer video -->
   <dialog class="trailer-dialog" id="trailer-dialog" aria-labelledby="trailer-dialog-title">
     <div class="dialog-head">
       <h3 id="trailer-dialog-title">Anteprima partita reale — Quiz-Zata!</h3>
-      <button class="plus-menu-btn dialog-close" type="button" aria-label="Chiudi trailer" data-close-trailer>×</button>
+      <button class="plus-menu-btn" type="button" aria-label="Chiudi trailer" data-close-trailer>×</button>
     </div>
     <video class="dialog-video" controls preload="none" data-dialog-video>
       <source src="./brag-output/brag.mp4" type="video/mp4">
